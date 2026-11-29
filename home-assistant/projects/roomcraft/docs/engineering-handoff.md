@@ -1,5 +1,7 @@
 # Roomcraft engineering handoff
 
+The Inspector’s Swap graphic action opens the shared model library with the selected object as its replacement target. The normal Studio Save path publishes the result. Use the previous Home Assistant resource backup to roll back the editor.
+
 Climate displays share the procedural tabletop thermometer model in `storybook-devices.mjs`. Home and Studio consume the same geometry. Use the previous Home Assistant resource backup to roll back art.
 
 The environment panel separates across-room comparison from room details. The asset-neutral menu pager provides page buttons for overflowing Home Dash dialogs and the main menu. Validate both navigation directions and close behavior at the target device viewport, then use the usual resource backup for rollback.

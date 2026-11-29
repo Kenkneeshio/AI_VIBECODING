@@ -1,5 +1,9 @@
 # Decision log
 
+## Direct graphic swap
+
+Studio authors can launch the existing model replacement workflow from the selected object. Reuse its compatibility and placement checks, preserve the item ID, footprint and entity binding, and record the replacement in Undo.
+
 ## Thermometer silhouette
 
 The wall tablet needs a small recognizable object at the saved angled view. Use a raised desktop case, inset LCD, rounded housing and subdued materials. Keep the editable footprint and dashboard anchors compatible with existing placements.

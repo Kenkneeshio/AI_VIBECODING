@@ -715,7 +715,7 @@
           const command = target?.item ? {kind:'replace', itemId:target.item.id, modelId:model.type}
             : {kind:'place', modelId:model.type, ...(target?.entity ? {entityId:target.entity.entity_id} : {})};
           rows.push([model.label, group + ' · ' + model.w + ' × ' + model.h + ' plan px',
-            [action(target ? 'Use model' : 'Place', () => apply(command))]]);
+            [action(target?.item ? 'Use graphic' : target ? 'Use model' : 'Place', () => apply(command))]]);
         }
       }
       list.replaceChildren();
@@ -744,6 +744,10 @@
         search.value = '';
         paint();
         if (!dialog.open) dialog.showModal();
+      },
+      openForItem(item) {
+        if (!dialog.open) dialog.showModal();
+        choose({item});
       },
       get isOpen() { return dialog.open; },
       close() { if (dialog.open) dialog.close(); },

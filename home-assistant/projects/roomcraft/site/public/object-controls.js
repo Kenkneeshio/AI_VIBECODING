@@ -495,7 +495,10 @@
     const road = item.type === 'scenerySideRoad';
     const zone = item.type === 'controlZone';
     const appearance = '<div class="inspector-block"><p class="inspector-label">APPEARANCE & POSITION</p>'
-      + field('Name', 'name', item.name) + variantField(template, item.type)
+      + field('Name', 'name', item.name)
+      + (dimensions.canSwap ? '<div class="inspector-actions"><button type="button" class="secondary-button" data-action="swap-graphic">Swap graphic</button></div>'
+        + '<p class="field-hint">Choose a compatible model for this object.</p>' : '')
+      + variantField(template, item.type)
       + '<div class="field-grid">' + field('Center X', 'x', item.x, 'number') + field('Center Y', 'y', item.y, 'number') + '</div>'
       + field('Rotation (degrees)', 'rotation', item.rotation, 'number', road ? 'disabled aria-describedby="side-road-alignment"' : '')
       + (road ? '<p class="field-hint" id="side-road-alignment">The road runs straight along the home’s plan grid, with a curved junction to the main street. Move its center or change its width and length; nearby facing buildings connect automatically when their entrances have a clear route.</p>' : '')

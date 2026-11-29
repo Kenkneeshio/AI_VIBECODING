@@ -1196,7 +1196,8 @@
   function renderInspector(){const root=document.getElementById('inspectorContent');if(!selected){root.innerHTML=`<div class="empty-inspector"><div class="empty-art">⌂</div><h3>A blank canvas for ideas.</h3><p>Select an object, room, wall, or fence to see its settings.</p><button class="secondary-button" id="openHelpButton" type="button" style="margin-top:19px">How to use the builder</button></div>`;return;}
     if(selected.kind==='item'){const o=project.items.find(o=>o.id===selected.id);if(!o){selected=null;renderInspector();return;}const t=templateByType[o.type] || {label:o.type,icon:'◇'};
       root.innerHTML=window.RoomcraftObjectControls.renderInspector(o,t,field,variantField,htmlEscape,entityOptions,{
-        height:Models.supportsHeight(o), locked:lockObjectDimensions
+        height:Models.supportsHeight(o), locked:lockObjectDimensions,
+        canSwap:templates.some(candidate => Models.canReplace(o,t,candidate))
       });return;}
     if(selected.kind==='hotspot'){const h=project.hotspots.find(h=>h.id===selected.id);if(!h){selected=null;renderInspector();return;}const x=parseFloat(h.style.left),y=parseFloat(h.style.top);root.innerHTML=`<div class="inspector-block"><p class="inspector-label">HOME ASSISTANT CONTROL</p><div class="selection-title"><span class="selection-icon">${h.entity.startsWith('cover.')?'▥':'✦'}</span><div><h3>${htmlEscape(h.title)}</h3><p>${htmlEscape(h.entity)}</p></div></div></div><div class="inspector-block"><p class="inspector-label">CONTROL & POSITION</p>${hotspotField('Title','title',h.title)}${hotspotField('Entity ID','entity',h.entity)}<div class="field-grid">${hotspotField('Left (%)','left',x,'number')}${hotspotField('Top (%)','top',y,'number')}</div><div class="field"><label for="hotspot-tap">Tap action</label><select id="hotspot-tap" data-hotspot-prop="tap"><option value="toggle" ${h.tap_action?.action==='toggle'?'selected':''}>Toggle</option><option value="more-info" ${h.tap_action?.action==='more-info'?'selected':''}>More info</option></select></div><div class="field"><label for="hotspot-hold">Hold action</label><select id="hotspot-hold" data-hotspot-prop="hold"><option value="none" ${!h.hold_action?'selected':''}>None</option><option value="more-info" ${h.hold_action?.action==='more-info'?'selected':''}>More info</option></select></div><p class="field-hint">Drag the marker on the plan or edit its percentage position here. It is included in Home Assistant YAML and editable JSON.</p></div><button type="button" class="danger-button" data-action="delete">Remove control</button>`;return;}
     const collection=selected.kind==='room'?project.rooms:project.walls;
@@ -1512,12 +1513,13 @@
     return true;
   }
 
-  function openModelLibrary() {
+  function openModelLibrary(item) {
     modelLibrary ??= Models.mount(document.body, () => ({items:project.items, entities:entityOptions}), command => {
       if (applyModelCommand(command)) modelLibrary.close();
       else showToast('This object or model is no longer available.');
     });
-    modelLibrary.open();
+    if(item) modelLibrary.openForItem(item);
+    else modelLibrary.open();
   }
 
   function openModelHandoff() {
@@ -1924,7 +1926,7 @@
       else if (hotspot) updateHotspotProperty(hotspot.dataset.hotspotProp, hotspot.value);
       if (activeField) document.getElementById(activeField)?.focus();
     });
-    document.getElementById('inspectorContent').addEventListener('click',e=>{const a=e.target.closest('[data-action]');if(a){if(a.dataset.action==='delete')deleteSelected();if(a.dataset.action==='duplicate')duplicateSelected();if(a.dataset.action==='rotate')rotateSelected(a.dataset.degrees);if(a.dataset.action==='reset-dimensions')resetObjectDimensions();if(a.dataset.action==='calibrate-presence')calibratePresence(true);if(a.dataset.action==='align-presence')calibratePresence(false);}if(e.target.id==='openHelpButton')document.getElementById('helpDialog').showModal();});
+    document.getElementById('inspectorContent').addEventListener('click',e=>{const a=e.target.closest('[data-action]');if(a){if(a.dataset.action==='swap-graphic'&&selected?.kind==='item'){const item=project.items.find(entry=>entry.id===selected.id);if(item)openModelLibrary(item);}if(a.dataset.action==='delete')deleteSelected();if(a.dataset.action==='duplicate')duplicateSelected();if(a.dataset.action==='rotate')rotateSelected(a.dataset.degrees);if(a.dataset.action==='reset-dimensions')resetObjectDimensions();if(a.dataset.action==='calibrate-presence')calibratePresence(true);if(a.dataset.action==='align-presence')calibratePresence(false);}if(e.target.id==='openHelpButton')document.getElementById('helpDialog').showModal();});
     document.getElementById('newRoomButton').addEventListener('click',addRoom);
     document.getElementById('focusCanvasButton').addEventListener('click',()=>setFocusCanvas(!focusCanvas));
     document.getElementById('zoomInButton').addEventListener('click',()=>{const r=viewport.getBoundingClientRect();zoomAt(1.2,r.width/2,r.height/2);});

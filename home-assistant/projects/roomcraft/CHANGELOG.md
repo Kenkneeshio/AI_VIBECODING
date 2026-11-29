@@ -1,5 +1,9 @@
 # Changelog
 
+## Swap object graphics from Studio
+
+- Open the compatible model picker directly from a selected object’s Inspector.
+
 ## Tabletop thermometer model
 
 - Replace the flat climate-display housing with a compact angled thermometer and a recessed LCD with larger digits.
