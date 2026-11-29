@@ -1,5 +1,7 @@
 # Roomcraft engineering handoff
 
+The shared object control in `roomcraft-card.js` owns the unavailable marker. It derives it from actual Home Assistant availability and removes it on recovery. Reinstall the previous resource revision to roll back.
+
 The Inspector’s Swap graphic action opens the shared model library with the selected object as its replacement target. The normal Studio Save path publishes the result. Use the previous Home Assistant resource backup to roll back the editor.
 
 Climate displays share the procedural tabletop thermometer model in `storybook-devices.mjs`. Home and Studio consume the same geometry. Use the previous Home Assistant resource backup to roll back art.

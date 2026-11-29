@@ -1,5 +1,9 @@
 # Decision log
 
+## Indicate offline controls in place
+
+Household users need to distinguish a reachable device that is off from a device Home Assistant cannot read. Use a red × on its control and the inactive lighting and animation already driven by unavailable telemetry. Covers keep their last known position with the unavailable marker.
+
 ## Direct graphic swap
 
 Studio authors can launch the existing model replacement workflow from the selected object. Reuse its compatibility and placement checks, preserve the item ID, footprint and entity binding, and record the replacement in Undo.

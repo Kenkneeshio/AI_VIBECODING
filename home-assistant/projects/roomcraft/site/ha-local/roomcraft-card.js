@@ -911,7 +911,11 @@ class RoomcraftObjectControl extends HTMLElement {
       :host([data-renderer="storybook"][data-offset]) .target{
         border:1px solid #73597280;background:radial-gradient(circle,#f9e9cf9c 0 3px,transparent 4px);
       }
-      :host([data-renderer="storybook"]) .target[data-state="unavailable"]::before{background:#7d718c}
+      .target[data-offline]::before,.target[data-toggleable="true"][data-offline]::before{
+        content:"×";position:absolute;right:0;top:0;z-index:5;width:10px;height:10px;
+        font:800 11px/9px system-ui,sans-serif;text-align:center;color:#ff575e;
+        border-radius:50%;background:#271518;box-shadow:0 0 0 1px #ffc5c65c;pointer-events:none
+      }
       .art{inset:5%;border-radius:50%;opacity:1;transition:background .18s,box-shadow .18s,filter .18s}
       .target[data-visual="none"] .art,.target[data-state="ready"] .art,
       .target[data-zone="true"][data-visual="device"] .art{display:none}
@@ -1251,6 +1255,8 @@ class RoomcraftObjectControl extends HTMLElement {
     const visualState = controlDisplayState(value, domain);
     const visualKind = controlVisualKind(this._config);
     this._button.setAttribute('data-state', visualState);
+    if (value === 'unavailable' || value === 'unknown') this._button.setAttribute('data-offline', '');
+    else this._button.removeAttribute('data-offline');
     const entityState = ['open', 'closed', 'opening', 'closing', 'locked', 'unlocked',
       'locking', 'unlocking'].includes(value) ? value :
       visualKind === 'door' && visualState === 'unavailable' ? 'unavailable' : '';

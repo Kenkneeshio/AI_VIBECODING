@@ -1,5 +1,9 @@
 # Changelog
 
+## Offline object indicators
+
+- Replace the control status dot with a tiny red × for unavailable or unknown entities.
+
 ## Swap object graphics from Studio
 
 - Open the compatible model picker directly from a selected object’s Inspector.

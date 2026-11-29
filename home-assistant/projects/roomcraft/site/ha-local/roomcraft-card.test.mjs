@@ -1005,6 +1005,8 @@ test('a bound table lamp keeps the crafted pleated-shade silhouette and follows 
   assert.equal(object._button.attributes['data-state'], 'on');
   object.hass = { states: { 'light.office': { state: 'unavailable' } } };
   assert.equal(object._button.attributes['data-state'], 'unavailable');
+  assert.equal(object._button.attributes['data-offline'], '');
+  assert.match(css, /\[data-offline\]::before[\s\S]*?content:"×"/);
   assert.throws(() => object.setConfig({ entity: 'light.office',
     roomcraft_light_form: 'giant_glow' }), /invalid device binding/i);
   object.disconnectedCallback();
