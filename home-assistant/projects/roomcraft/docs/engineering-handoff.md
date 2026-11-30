@@ -1,5 +1,7 @@
 # Roomcraft engineering handoff
 
+Object hold handling is shared in `roomcraft-card.js`. Roomcraft handles vacuum and capable light details, and Home Assistant owns native fan, switch and other details. Redeploy the previous resource revision to roll back.
+
 The shared object control in `roomcraft-card.js` owns the unavailable marker. It derives it from actual Home Assistant availability and removes it on recovery. Reinstall the previous resource revision to roll back.
 
 The Inspector’s Swap graphic action opens the shared model library with the selected object as its replacement target. The normal Studio Save path publishes the result. Use the previous Home Assistant resource backup to roll back the editor.

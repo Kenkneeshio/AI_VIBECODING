@@ -1,5 +1,9 @@
 # Decision log
 
+## Hold gestures open device details
+
+Household operators can hold the illustrated object without accidentally toggling it. Vacuum holds open its Roomcraft panel, capable lights open Roomcraft light controls, and the other entities use native Home Assistant details. Preserve intentional custom hold bindings.
+
 ## Indicate offline controls in place
 
 Household users need to distinguish a reachable device that is off from a device Home Assistant cannot read. Use a red × on its control and the inactive lighting and animation already driven by unavailable telemetry. Covers keep their last known position with the unavailable marker.

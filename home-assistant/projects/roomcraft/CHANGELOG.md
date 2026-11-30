@@ -1,5 +1,9 @@
 # Changelog
 
+## Hold for object details
+
+- Long-press the vacuum to open its Roomcraft controls. Suppress accidental taps from a browser context event during a hold.
+
 ## Offline object indicators
 
 - Replace the control status dot with a tiny red × for unavailable or unknown entities.

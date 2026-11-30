@@ -798,7 +798,9 @@ test('vacuum artwork opens map controls and calls safe vacuum and room services'
   };
   assert.equal(object._button.attributes['data-visual'], 'vacuum');
   assert.match(object._button.attributes['aria-label'], /Tap for vacuum controls/);
-  object._activate('tap');
+  object._activate('hold');
+  assert.equal(object._vacuumPanel.hidden, false);
+  object._activate('hold');
   assert.equal(object._vacuumPanel.hidden, false);
   assert.match(object._vacuumMapImage.src, /camera\.l10s_ultra_map/);
   assert.equal(object._vacuumRooms.children.length, 2);
@@ -1861,4 +1863,21 @@ test('LAN publication blocks unsafe structure before reads/uploads/saves and acc
   await write(valid);
   assert.equal(uploads,1);
   assert.deepEqual(saved.roomcraft_layout,valid);
+});
+
+
+test('a long-press context event never falls through to the light toggle', () => {
+  const object = new ObjectControl();
+  object.setConfig({entity:'light.study',roomcraft_hold_action:'more-info'});
+  let calls = 0;
+  object.hass = {states:{'light.study':{state:'off'}},callService:() => {++calls;}};
+  const button = object._button;
+  button.listeners.pointerdown({button:0,clientX:10,clientY:10});
+  button.listeners.contextmenu({preventDefault(){}});
+  button.listeners.contextmenu({preventDefault(){}});
+  button.listeners.pointerup();
+  button.listeners.click();
+  assert.equal(calls,0);
+  assert.equal(button.attributes['data-feedback'],'hold');
+  object.disconnectedCallback();
 });

@@ -887,7 +887,7 @@ class RoomcraftObjectControl extends HTMLElement {
     style.textContent = `
       :host{display:block;box-sizing:border-box;min-width:32px;min-height:32px;transition:left 1.3s linear,top 1.3s linear}
       :host([data-passive]),.target:disabled{pointer-events:none!important}
-      .target{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;border-radius:12px;background:transparent;color:transparent;box-shadow:none;appearance:none;-webkit-appearance:none;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+      .target{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;border-radius:12px;background:transparent;color:transparent;box-shadow:none;appearance:none;-webkit-appearance:none;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
       .target:hover,.target:focus-visible{outline:2px solid #7ee8d2;outline-offset:1px}
       .target:active{filter:brightness(1.25)}
       .target[data-toggleable="true"]::before{content:"";position:absolute;right:2px;top:2px;z-index:5;width:4px;height:4px;border-radius:50%;background:#e04444;box-shadow:0 0 0 1px #190b0bcc;pointer-events:none}
@@ -1128,7 +1128,8 @@ class RoomcraftObjectControl extends HTMLElement {
     button.addEventListener('contextmenu', event => {
       event.preventDefault();
       clearTimeout(this._holdTimer);
-      if (this._held) { this._held = false; return; }
+      if (this._held || this._moved || this._actionFor('hold') === 'none') return;
+      this._held = true;
       this._activate('hold');
     });
     button.addEventListener('keydown', event => {
@@ -1366,7 +1367,12 @@ class RoomcraftObjectControl extends HTMLElement {
 
   _actionFor(kind) {
     const action = this._config[kind === 'hold' ? 'roomcraft_hold_action' : 'roomcraft_tap_action'];
-    return controlActions.resolve(action, kind, this._targetFor(kind), this._config.entity, this._hass?.services);
+    const target = this._targetFor(kind);
+    const resolved = controlActions.resolve(action, kind, target, this._config.entity, this._hass?.services);
+    if (kind === 'hold' && resolved === 'more-info' && target === this._config.entity && target.startsWith('vacuum.')) {
+      return 'vacuum-panel';
+    }
+    return resolved;
   }
 
   _targetFor(kind) {
@@ -1380,7 +1386,10 @@ class RoomcraftObjectControl extends HTMLElement {
     let action = this._actionFor(kind);
     if (action === 'none') return;
     this._acknowledge(kind);
-    if (action === 'vacuum-panel') { this._toggleVacuumPanel(); return; }
+    if (action === 'vacuum-panel') {
+      if (kind === 'tap' || this._vacuumPanel.hidden) this._toggleVacuumPanel();
+      return;
+    }
     const targetId = this._targetFor(kind);
     const targetState = this._hass.states?.[targetId]?.state;
     if (['toggle', 'activate'].includes(action) &&
