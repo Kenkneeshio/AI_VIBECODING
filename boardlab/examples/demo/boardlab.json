@@ -1,0 +1,27 @@
+{
+  "required": ["layout", "spice", "pdn"],
+  "routing": {"nets": {"IN": {"width_mm": 0.3}, "GND": {"width_mm": 0.4}}},
+  "variants": [{}, {"fillet_radius_mm": 0.6}],
+  "analyses": {
+    "copper_um": 35,
+    "max_resistance_ohm": {"IN": 0.15},
+    "trace_dc": [{"net":"IN","source_pad":"J1.1","loads_a":{"R1.1":0.1},"max_drop_v":0.01}],
+    "kipi_dc": {
+      "setup": {
+        "vrms":[{"name":"J1","output":{"ref":"J1","net":"IN","pins":["1"]},"voltage":3.3}],
+        "loads":[{"name":"R1","supply":{"ref":"R1","net":"IN","pins":["1"]},"current":0.1}]
+      },
+      "max_drop_v":{"R1":0.01}
+    },
+    "spice": {"limits": {"out": {"min": 0.015, "max": 1.0}}},
+    "ltspice": {"limits": {"V(out)": {"min": 0.015, "max": 1.0}}},
+    "xyce": {"limits": {"VM(OUT)": {"min": 0.015, "max": 1.0}}},
+    "pdn": {
+      "source_r_ohm": 0.03, "source_l_h": 1e-9,
+      "capacitors": [{"c_f": 1e-6, "esr_ohm": 0.02, "esl_h": 1e-9}],
+      "start_hz": 100, "stop_hz": 100000000, "points": 8192,
+      "c_scales": [0.7,0.8,0.9,1.0,1.1,1.2,1.3,1.4], "target_ohm": 1,
+      "backend": "auto"
+    }
+  }
+}

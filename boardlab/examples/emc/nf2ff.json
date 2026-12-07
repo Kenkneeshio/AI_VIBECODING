@@ -1,0 +1,69 @@
+{
+  "path": {
+    "net": "RAIL",
+    "from_pad": "TP3.1",
+    "to_pad": "TP4.1",
+    "reference_net": "GND",
+    "reference_layer": "B.Cu",
+    "height_mm": 0.2,
+    "epsilon_r": 4.2,
+    "copper_um": 35
+  },
+  "excitation_source": "Synthetic isolated RMS sinusoidal currents and illustrative engineering masks for the characterization coupon.",
+  "conducted": {
+    "receiver_ohm": 50,
+    "lisn_l_h": 5e-05,
+    "lisn_series_ohm": 5,
+    "coupling_f": 1e-07,
+    "dut_shunt_ohm": 1000,
+    "rbw_hz": 9000,
+    "lines": [
+      {
+        "hz": 150000,
+        "current_rms_a": 1e-06,
+        "limit_dbuv": 55
+      },
+      {
+        "hz": 1000000,
+        "current_rms_a": 2e-06,
+        "limit_dbuv": 55
+      },
+      {
+        "hz": 10000000,
+        "current_rms_a": 1e-06,
+        "limit_dbuv": 55
+      }
+    ]
+  },
+  "radiated": {
+    "distance_m": 3,
+    "angle_step_deg": 15,
+    "rbw_hz": 120000,
+    "lines": [
+      {
+        "hz": 1000000000.0,
+        "current_rms_a": 0.0001,
+        "limit_dbuv_m": 65
+      },
+      {
+        "hz": 1500000000.0,
+        "current_rms_a": 0.0001,
+        "limit_dbuv_m": 65
+      },
+      {
+        "hz": 2000000000.0,
+        "current_rms_a": 0.0001,
+        "limit_dbuv_m": 65
+      }
+    ],
+    "engine": "openems_nf2ff",
+    "loss_tangent": 0.018,
+    "mesh_mm": [
+      2.0,
+      1.2
+    ],
+    "max_steps": 65000,
+    "energy_db": -45,
+    "mesh_tolerance_db": 3
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "mode":"analyze",
+  "required":["layout","ground_loop"],
+  "analyses":{
+    "spice":false,
+    "ground_loop":{
+      "topology_source":"Split-ground fixture with one fitted R1 link. The 20 mΩ impedance represents the assumed resistance of the conductive jumper, pads and solder joints between its external contact planes. Each side's modeled copper path is assumed 4 mΩ/20 nH. A second path through external test equipment presents 172 mΩ/1 µH with an illustrative 20 mV ground-potential difference. These are bench assumptions.",
+      "nodes":[
+        {"id":"analog","pad":"A1.1","net":"AGND"},
+        {"id":"analog_link","pad":"R1.1","net":"AGND"},
+        {"id":"digital_link","pad":"R1.2","net":"DGND"},
+        {"id":"digital","pad":"D1.1","net":"DGND"}
+      ],
+      "branches":[
+        {"id":"analog_copper","kind":"board_return","from":"analog","to":"analog_link","resistance_ohm":0.004,"inductance_h":2e-8},
+        {"id":"jumper","kind":"component","component_ref":"R1","from":"analog_link","to":"digital_link","resistance_ohm":0.020,"inductance_h":2e-9},
+        {"id":"digital_copper","kind":"board_return","from":"digital_link","to":"digital","resistance_ohm":0.004,"inductance_h":2e-8},
+        {"id":"instrument","kind":"cable","from":"analog","to":"digital","resistance_ohm":0.172,"inductance_h":1e-6,"drive_v_dc":0.020,"drive_v_rms":0.020}
+      ],
+      "frequencies_hz":[0,60,10000],
+      "max_circulating_a_rms":0.12,
+      "voltage_probes":[
+        {"id":"ground_link","positive":"analog_link","negative":"digital_link","max_diff_mv":3},
+        {"id":"board_contacts","positive":"analog","negative":"digital","max_diff_mv":4}
+      ]
+    }
+  }
+}

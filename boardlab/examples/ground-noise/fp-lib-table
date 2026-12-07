@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "BoardLab")(type "KiCad")(uri "${KIPRJMOD}/BoardLab.pretty")(options "")(descr "Kelvin foil fixture contacts"))
+)

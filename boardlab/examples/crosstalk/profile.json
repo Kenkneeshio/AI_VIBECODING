@@ -1,0 +1,15 @@
+{
+  "aggressor": "DP",
+  "victim": "DN",
+  "source_pad": "J1.1",
+  "ground_net": "GND",
+  "reference_layer": "B.Cu",
+  "drive_v": 1.0,
+  "rise_time_ps": 100,
+  "source_ohm": 50,
+  "load_ohm": 50,
+  "victim_near_ohm": 50,
+  "victim_far_ohm": 50,
+  "max_next_mv": 50,
+  "max_fext_mv": 30
+}

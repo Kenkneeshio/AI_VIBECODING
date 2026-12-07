@@ -1,0 +1,11 @@
+{
+  "ground_net": "GND",
+  "reference_layer": "B.Cu",
+  "launch_mm": 1.5,
+  "max_delta_ohm": 2.0,
+  "lines": [
+    {"net": "TX", "target_ohm": 50, "tolerance_ohm": 3, "widths_mm": [0.3, 0.34, 0.38, 0.4, 0.42]},
+    {"pair": ["DP", "DN"], "target_ohm": 100, "tolerance_ohm": 5,
+     "widths_mm": [0.26, 0.3, 0.34, 0.38], "gaps_mm": [0.16, 0.22, 0.28]}
+  ]
+}

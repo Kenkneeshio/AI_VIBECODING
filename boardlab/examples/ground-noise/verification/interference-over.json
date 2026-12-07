@@ -1,0 +1,116 @@
+{
+  "name": "ground_noise",
+  "status": "fail",
+  "dc": {
+    "net": "GND",
+    "pads": [
+      "K1.1",
+      "K2.1",
+      "K3.1",
+      "K4.1"
+    ],
+    "current_a": 1.0,
+    "meshes": [
+      {
+        "max_edge_mm": 0.7,
+        "triangles": 34071,
+        "nodes": 17707,
+        "voltages_v": {
+          "K1.1": 0.001237871282818695,
+          "K2.1": 0.0,
+          "K3.1": 0.0008735728920056231,
+          "K4.1": 0.000364298853633536
+        },
+        "transfer_ohm": 0.0005092740383720871,
+        "shift_mv": 0.5092740383720871,
+        "driving_point_ohm": 0.001237871282818695,
+        "drive_drop_mv": 1.237871282818695,
+        "kcl_relative_error": 2.879252392062881e-12,
+        "warnings": []
+      },
+      {
+        "max_edge_mm": 0.35,
+        "triangles": 55839,
+        "nodes": 28694,
+        "voltages_v": {
+          "K1.1": 0.0012382992873692566,
+          "K2.1": 0.0,
+          "K3.1": 0.0008738093276096924,
+          "K4.1": 0.0003644911816322422
+        },
+        "transfer_ohm": 0.0005093181459774502,
+        "shift_mv": 0.5093181459774502,
+        "driving_point_ohm": 0.0012382992873692566,
+        "drive_drop_mv": 1.2382992873692567,
+        "kcl_relative_error": 2.929434472775938e-12,
+        "warnings": []
+      }
+    ],
+    "copper_mm": {
+      "F.Cu": 0.035,
+      "B.Cu": 0.035
+    },
+    "model": "KiPI DC sheet and via-barrel FEM, copper at 20 \u00b0C. High-impedance sense contacts on the same net.",
+    "board_assumptions": [],
+    "limit_mv": 0.4,
+    "mesh_delta_mv": 4.4107605363108426e-05,
+    "mesh_tolerance_mv": 0.02,
+    "driving_point_ohm": 0.0012382992873692566,
+    "transfer_ohm": 0.0005093181459774502,
+    "converged": true,
+    "pass_both": false
+  },
+  "bounce": {
+    "lines": [
+      {
+        "hz": 1000000.0,
+        "current_rms_a": 0.1,
+        "transfer_real_ohm": 0.0005093181459774502,
+        "transfer_imag_ohm": 0.003141592653589793,
+        "transfer_abs_ohm": 0.003182610465468758,
+        "noise_mv_rms": 0.3182610465468758,
+        "coarse_mv_rms": 0.3182603407157287,
+        "limit_mv": 2.0,
+        "noise_dbuv": 50.05566973095022,
+        "worst_margin_db": 15.964930182329397,
+        "pass_both": true
+      },
+      {
+        "hz": 10000000.0,
+        "current_rms_a": 0.2,
+        "transfer_real_ohm": 0.0005093181459774502,
+        "transfer_imag_ohm": 0.03141592653589793,
+        "transfer_abs_ohm": 0.031420054823038696,
+        "noise_mv_rms": 6.28401096460774,
+        "coarse_mv_rms": 6.284010821617338,
+        "limit_mv": 8.0,
+        "noise_dbuv": 75.96473868287903,
+        "worst_margin_db": 2.097061056959842,
+        "pass_both": true
+      },
+      {
+        "hz": 30000000.0,
+        "current_rms_a": 0.1,
+        "transfer_real_ohm": 0.0005093181459774502,
+        "transfer_imag_ohm": 0.0942477796076938,
+        "transfer_abs_ohm": 0.09424915578377477,
+        "noise_mv_rms": 9.424915578377476,
+        "coarse_mv_rms": 9.424915554542961,
+        "limit_mv": 8.0,
+        "noise_dbuv": 79.48554937594596,
+        "worst_margin_db": -1.423749636107087,
+        "pass_both": false
+      }
+    ],
+    "model_source": "Illustrative 0.5 nH signed transfer-inductance sensitivity fixture for K1\u2192K2 injection, observed K3 minus K4. This value is an assigned bench hypothesis.",
+    "inductance_h": 5e-10,
+    "valid_through_hz": 30000000.0,
+    "transfer_resistance_ohm": 0.0005093181459774502,
+    "resistance_source": "KiPI four-terminal DC extraction",
+    "model": "One-way Ztransfer(f) = Rtransfer + j\u03c9Ltransfer for the declared source/probe orientation and valid band."
+  },
+  "detail": "Ground shift 0.509318 mV DC; maximum sampled AC noise 9.42492 mV RMS. The DC shift exceeds its limit. AC RMS limit exceeded at 3e+07 Hz.",
+  "unassessed": [
+    "Separate ground nets or physical bonds, mutual coupling to unrelated circuits, skin/proximity effects, resonances and unlisted noise tones."
+  ]
+}

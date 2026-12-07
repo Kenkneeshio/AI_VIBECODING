@@ -1,0 +1,12 @@
+{
+  "net": "RAIL",
+  "source_pad": "TP1.1",
+  "load_pad": "TP2.1",
+  "current_a": 1.0,
+  "max_rise_c": 20.0,
+  "ambient_c": 25.0,
+  "airflow_m_s": 0.0,
+  "grid_mm": 0.125,
+  "capacity_ceiling_a": 4.0,
+  "stackup": {"copper_um": 35, "dielectric": "FR4", "board_thickness_mm": 1.6}
+}

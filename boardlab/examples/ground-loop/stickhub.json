@@ -1,0 +1,16 @@
+{
+  "topology_source": "Illustrative external fixture on two real ground contacts of Stefan Hamminga's StickHub. Equivalent 10 mΩ/50 nH board path and the chassis bonds are assumed for this bench case. Each source is an assumed potential difference, independent of USB traffic.",
+  "nodes": [
+    {"id":"usb_a","pad":"J7.4","net":"GND"},
+    {"id":"usb_b","pad":"J8.4","net":"GND"},
+    {"id":"chassis","external":"Fixture enclosure bonding stud"}
+  ],
+  "branches": [
+    {"id":"foil","kind":"board_return","from":"usb_a","to":"usb_b","resistance_ohm":0.01,"inductance_h":5e-8},
+    {"id":"cable","kind":"cable","from":"usb_a","to":"chassis","resistance_ohm":0.08,"inductance_h":5e-7,"drive_v_dc":0.02,"drive_v_rms":0.02},
+    {"id":"shield","kind":"shield","from":"chassis","to":"usb_b","resistance_ohm":0.11,"inductance_h":4.5e-7}
+  ],
+  "frequencies_hz":[0,60,10000],
+  "max_circulating_a_rms":0.12,
+  "voltage_probes":[{"id":"contact_difference","positive":"usb_a","negative":"usb_b","max_diff_mv":2}]
+}

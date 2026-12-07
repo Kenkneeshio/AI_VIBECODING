@@ -1,0 +1,657 @@
+[
+  {
+    "package": "antmicro--gerber2ems",
+    "material": "distribution",
+    "file": "antmicro--gerber2ems.zip",
+    "upstream_url": "https://codeload.github.com/antmicro/gerber2ems/zip/HEAD",
+    "commit": "e36486a029b9c8b35ea38ff1d8cbd95c99090a36",
+    "bytes": 12091275,
+    "sha256": "449fbf357bef2df08017b54dd7bece87d39a16268cce7b2f5110fed593b9295f"
+  },
+  {
+    "package": "awslabs--palace",
+    "material": "distribution",
+    "file": "awslabs--palace.zip",
+    "upstream_url": "https://codeload.github.com/awslabs/palace/zip/HEAD",
+    "commit": "c9f2dfecd8b81d48e74a91fb0cc71c17c77a8abf",
+    "bytes": 67142691,
+    "sha256": "0667b85c020e46a220fb61bf63eecc7449e89d23a429857f06e901731699a66f"
+  },
+  {
+    "package": "binary--ADI Power Studio.exe",
+    "material": "executable",
+    "file": "ADI Power Studio.exe",
+    "bytes": 10572288,
+    "sha256": "5cec4f3e2a612c992df5c4360e420781a8fb9e51c71c009da88c63d90db4c754"
+  },
+  {
+    "package": "binary--ADIsimCLK.exe",
+    "material": "executable",
+    "file": "ADIsimCLK.exe",
+    "bytes": 2035200,
+    "sha256": "a7cc5af198ae8582799fd11872ec5dc54dc68cc2c5141a3f30e648b6f9f3a999"
+  },
+  {
+    "package": "binary--ADISimRF.exe.deploy",
+    "material": "executable",
+    "file": "ADISimRF.exe.deploy",
+    "bytes": 2675312,
+    "sha256": "c664fa965d16ec4eda19d3dc779e2b0f25dd22d5908e8b6602cabb40f7215287"
+  },
+  {
+    "package": "binary--horizon-eda.exe",
+    "material": "executable",
+    "file": "horizon-eda.exe",
+    "bytes": 22216704,
+    "sha256": "f291d020537730d8915aa07ab007825f19237289b8415e6e14bda0cd97d76477"
+  },
+  {
+    "package": "binary--Intro_simplis.exe",
+    "material": "executable",
+    "file": "Intro_simplis.exe",
+    "bytes": 2127360,
+    "sha256": "cf8ebdb980e0a4d10e300dc43abcb51622bef952a541ebc1d20ac9997a30f572"
+  },
+  {
+    "package": "binary--kicad-cli.exe",
+    "material": "executable",
+    "file": "kicad-cli.exe",
+    "bytes": 2629984,
+    "sha256": "52cc81a0bbdc68006e56beb5cab821c8b5cbc5cd392c0dc9e58728471107f977"
+  },
+  {
+    "package": "binary--librepcb-cli.exe",
+    "material": "executable",
+    "file": "librepcb-cli.exe",
+    "bytes": 17528320,
+    "sha256": "d4403b87370bc721e431c270e92e242f1d4126466f108788caca3a83fbce9e5a"
+  },
+  {
+    "package": "binary--LTpowerCAD.exe",
+    "material": "executable",
+    "file": "LTpowerCAD.exe",
+    "bytes": 31054848,
+    "sha256": "9d66678930e9c69dc6049317f63819cc94b8a222ed74f731eadb209051d9fb6b"
+  },
+  {
+    "package": "binary--LTpowerPlannerIII.exe",
+    "material": "executable",
+    "file": "LTpowerPlannerIII.exe",
+    "bytes": 5897728,
+    "sha256": "a7cac56edc377bfdc8633b21460828abe44cc29b2a7be08fdb5008cd59178a26"
+  },
+  {
+    "package": "binary--LTpowerPlay.Shell.exe",
+    "material": "executable",
+    "file": "LTpowerPlay.Shell.exe",
+    "bytes": 31075328,
+    "sha256": "0c705903b7f556e5b1d3aed5a710ca2d8749a39d8b26e0378a4cb5a3e1c2c7f6"
+  },
+  {
+    "package": "binary--LTspice.exe",
+    "material": "executable",
+    "file": "LTspice.exe",
+    "bytes": 79391344,
+    "sha256": "df55998a759798712b74552d126255320e3555fbaac38b6b65f4994be7ee703f"
+  },
+  {
+    "package": "binary--SDPDrivers.exe",
+    "material": "executable",
+    "file": "SDPDrivers.exe",
+    "bytes": 20451144,
+    "sha256": "3625a7f295079809017add44adace7daa6e70368c54fecafdafc857d783fe4ff"
+  },
+  {
+    "package": "binary--SimPLL_AD.exe",
+    "material": "executable",
+    "file": "SimPLL_AD.exe",
+    "bytes": 2875392,
+    "sha256": "228894bff8a3fc236ba20f6a276042940ac8c37c239f29f0a0c6ef70ba47c1e9"
+  },
+  {
+    "package": "binary--TotalPhaseUSB-v2.12.exe",
+    "material": "executable",
+    "file": "TotalPhaseUSB-v2.12.exe",
+    "bytes": 5668878,
+    "sha256": "ca358fa162a46dd68014c2612111c177c51ebe1c9c9e7539fb6d8194c74a1765"
+  },
+  {
+    "package": "binary--uninstall.exe",
+    "material": "executable",
+    "file": "uninstall.exe",
+    "bytes": 107019,
+    "sha256": "fd38ed5f8d6dd2dd06650a67b1ac6f41ee7a36943c3d5584e7acdab54d72a0de"
+  },
+  {
+    "package": "cocotb--cocotb",
+    "material": "distribution",
+    "file": "cocotb--cocotb.zip",
+    "upstream_url": "https://codeload.github.com/cocotb/cocotb/zip/HEAD",
+    "commit": "803dc090d3b7469f3b428afc7087e6720ad74f93",
+    "bytes": 1700019,
+    "sha256": "93fcab677a5651a9324f6c5161fa46f281be5fdf8814a67c88195a0c9474c5a3"
+  },
+  {
+    "package": "ediloren--FasterCap",
+    "material": "distribution",
+    "file": "ediloren--FasterCap.zip",
+    "upstream_url": "https://codeload.github.com/ediloren/FasterCap/zip/HEAD",
+    "commit": "b42179a8fdd25ab42fe45527282b4a738d7e7f87",
+    "bytes": 646009,
+    "sha256": "970e90ffea18cfc65401e6f4924c4b2d7facdb28dfa52fe76c825e47d38a4668"
+  },
+  {
+    "package": "ediloren--FastHenry2",
+    "material": "distribution",
+    "file": "ediloren--FastHenry2.zip",
+    "upstream_url": "https://codeload.github.com/ediloren/FastHenry2/zip/HEAD",
+    "commit": "363e43ed57ad3b9affa11cba5a86624fad0edaa9",
+    "bytes": 1254695,
+    "sha256": "73a96672845bdffdfecdf471a829c8ffd2e76c28d64eca94766b35ed35dd981e"
+  },
+  {
+    "package": "efabless--openlane2",
+    "material": "distribution",
+    "file": "efabless--openlane2.zip",
+    "upstream_url": "https://codeload.github.com/efabless/openlane2/zip/HEAD",
+    "commit": "a7b0e6dba75ee7e891ff3d7824b29473d9cad289",
+    "bytes": 9931659,
+    "sha256": "66642a417e1106ce371a1d38e10b0b2695ed6c455232aa484aaa7e39dfde224a"
+  },
+  {
+    "package": "extra--atlc",
+    "material": "distribution",
+    "file": "atlc_4.6.1.orig.tar.bz2",
+    "upstream_url": "https://deb.debian.org/debian/pool/main/a/atlc/atlc_4.6.1.orig.tar.bz2",
+    "bytes": 1784110,
+    "sha256": "0ad8f9bb2a9c59ed452ffd8fdbad85a53d0c3022e69d479caa4ab9c0a6841321"
+  },
+  {
+    "package": "extra--GNU-Electric",
+    "material": "distribution",
+    "file": "electric-9.08.1.jar",
+    "upstream_url": "https://ftp.gnu.org/gnu/electric/electric-9.08.1.jar",
+    "bytes": 23522893,
+    "sha256": "a4fabcedfb50cf8fb04d9e0f91be80c55c026f2f5c5b1214e493128f2b8e022c"
+  },
+  {
+    "package": "extra--KiPI",
+    "material": "distribution",
+    "file": "KiPI.zip",
+    "upstream_url": "https://codeload.github.com/drewsum/KiPI/zip/HEAD",
+    "commit": "a8591905ca8cd378ede1202117b2f1e0d36de5bc",
+    "bytes": 12813750,
+    "sha256": "20c92d810d0936d015f02b2b6f65a0d792dc7529b7ce370abd331a85f84d7979"
+  },
+  {
+    "package": "extra--KiPIDA",
+    "material": "distribution",
+    "file": "KiPIDA.zip",
+    "upstream_url": "https://codeload.github.com/kbralten/KiPIDA/zip/HEAD",
+    "commit": "6eb98a02ad28698ca11c078df54586e0a3f74fe4",
+    "bytes": 263874,
+    "sha256": "986f0a7d523b0dbd7398265cd71db33560794173c98c6a1509c74cf81234425b"
+  },
+  {
+    "package": "extra--pcb-rnd",
+    "material": "distribution",
+    "file": "pcb-rnd_3.1.10.orig.tar.bz2",
+    "upstream_url": "https://deb.debian.org/debian/pool/main/p/pcb-rnd/pcb-rnd_3.1.10.orig.tar.bz2",
+    "bytes": 5171571,
+    "sha256": "e7f2844311ccd08a55e75bafc0cc8dde75f85af66d30d73059b2f8aa77abcdf2"
+  },
+  {
+    "package": "extra--Xyce",
+    "material": "distribution",
+    "file": "Xyce.zip",
+    "upstream_url": "https://codeload.github.com/Xyce/Xyce/zip/HEAD",
+    "commit": "369a7be860d0d55b147d7fe5defd47c992439859",
+    "bytes": 28360479,
+    "sha256": "de72595963a9bed1cc432f30500f981b94abea248c56e3450e27dd990514c8cb"
+  },
+  {
+    "package": "freerouting--freerouting",
+    "material": "distribution",
+    "file": "freerouting--freerouting.zip",
+    "upstream_url": "https://codeload.github.com/freerouting/freerouting/zip/HEAD",
+    "commit": "ed809d24661f2b340ae17234f7ffc349ca7e6227",
+    "bytes": 1060588277,
+    "sha256": "d36f913907dbc715d214e79ff3caa5111e3f611061417f740db58be9460302e6"
+  },
+  {
+    "package": "gerbv--gerbv",
+    "material": "distribution",
+    "file": "gerbv--gerbv.zip",
+    "upstream_url": "https://codeload.github.com/gerbv/gerbv/zip/HEAD",
+    "commit": "b941a4a562f99127684198658dcd22d97c530d0c",
+    "bytes": 5088495,
+    "sha256": "734b030597b27ba2978fea3b1057a91287ef0945019dd4ec28470a7a7eeead59"
+  },
+  {
+    "package": "ghdl--ghdl",
+    "material": "distribution",
+    "file": "ghdl--ghdl.zip",
+    "upstream_url": "https://codeload.github.com/ghdl/ghdl/zip/HEAD",
+    "commit": "4cbc8e4737ae36925117bb23911d5aefcc4208f4",
+    "bytes": 17493131,
+    "sha256": "aaa6bb1fa44d5205d1864be55e4afc9f35849d105b4c42d93629189eeee8cdfe"
+  },
+  {
+    "package": "google--gf180mcu-pdk",
+    "material": "distribution",
+    "file": "google--gf180mcu-pdk.zip",
+    "upstream_url": "https://codeload.github.com/google/gf180mcu-pdk/zip/HEAD",
+    "commit": "de3240d7529a6970437ac3344820aaae7839f215",
+    "bytes": 33546449,
+    "sha256": "c09dcda91d0fdb0a83ff2e07c43124190deabc9e1b77d5a2c2bf8fc81791afad"
+  },
+  {
+    "package": "google--skywater-pdk",
+    "material": "distribution",
+    "file": "google--skywater-pdk.zip",
+    "upstream_url": "https://codeload.github.com/google/skywater-pdk/zip/HEAD",
+    "commit": "7198cf647113f56041e02abf3eb623692820c5e1",
+    "bytes": 2791644,
+    "sha256": "d1796cf3ad35c11ed27087689a151485e592098c2a006a00175998035385a704"
+  },
+  {
+    "package": "gtkwave--gtkwave",
+    "material": "distribution",
+    "file": "gtkwave--gtkwave.zip",
+    "upstream_url": "https://codeload.github.com/gtkwave/gtkwave/zip/HEAD",
+    "commit": "e40ba7937336824f12f7db870ea36f6f090dd90d",
+    "bytes": 4487692,
+    "sha256": "8246baec6579db03a2f95d8cbbcfd0136df5f54ecd3def4720d018c8fb405949"
+  },
+  {
+    "package": "horizon-eda--horizon",
+    "material": "distribution",
+    "file": "horizon-eda--horizon.zip",
+    "upstream_url": "https://codeload.github.com/horizon-eda/horizon/zip/HEAD",
+    "commit": "79e3422646262e982ab6d2b870857490270fc875",
+    "bytes": 5645742,
+    "sha256": "1565ea541de272852fcac58ad69e98971d08acfef2acd3afb2c4a5943cd0fe0a"
+  },
+  {
+    "package": "IHP-GmbH--IHP-Open-PDK",
+    "material": "distribution",
+    "file": "IHP-GmbH--IHP-Open-PDK.zip",
+    "upstream_url": "https://codeload.github.com/IHP-GmbH/IHP-Open-PDK/zip/HEAD",
+    "commit": "e73adb4045731ddec21634146d536380057f6a26",
+    "bytes": 399711409,
+    "sha256": "a845bfa92855052a010ac56ec597da0335799319a0b854db19375738888ddac4"
+  },
+  {
+    "package": "INTI-CMNB--KiBot",
+    "material": "distribution",
+    "file": "INTI-CMNB--KiBot.zip",
+    "upstream_url": "https://codeload.github.com/INTI-CMNB/KiBot/zip/HEAD",
+    "commit": "b81caf648b7eaf687b14c4290cc7e50d66eede33",
+    "bytes": 42629970,
+    "sha256": "e6f0f651c77dbac6cc3886a238822066b49249fe34a84d28d29a623b59392ec7"
+  },
+  {
+    "package": "KiCad--kicad-source-mirror",
+    "material": "distribution",
+    "file": "KiCad--kicad-source-mirror.zip",
+    "upstream_url": "https://codeload.github.com/KiCad/kicad-source-mirror/zip/HEAD",
+    "commit": "1849c92858594da9f869a4baff0bd628380bc381",
+    "bytes": 333945919,
+    "sha256": "3b9aae50127e1155915bf67f48b55da30c6378a959e618adad480873731b1761"
+  },
+  {
+    "package": "KLayout--klayout",
+    "material": "distribution",
+    "file": "KLayout--klayout.zip",
+    "upstream_url": "https://codeload.github.com/KLayout/klayout/zip/HEAD",
+    "commit": "a5f9de85ff66f6d057ac4111bcd6a4a7e5eb7d48",
+    "bytes": 106917851,
+    "sha256": "7e86f12d05404874a15620cb8c6346c09cf9f0bd571dd92e7b2f30b653e26d11"
+  },
+  {
+    "package": "lepton-eda--lepton-eda",
+    "material": "distribution",
+    "file": "lepton-eda--lepton-eda.zip",
+    "upstream_url": "https://codeload.github.com/lepton-eda/lepton-eda/zip/HEAD",
+    "commit": "e60a2972828ce988e4f647b7d9ba00f63dfe7239",
+    "bytes": 10391533,
+    "sha256": "c93d342b3815ed6dcb9bdf8d153497c467d859cc43900a322485cde04c434d8d"
+  },
+  {
+    "package": "LibrePCB--LibrePCB",
+    "material": "distribution",
+    "file": "LibrePCB--LibrePCB.zip",
+    "upstream_url": "https://codeload.github.com/LibrePCB/LibrePCB/zip/HEAD",
+    "commit": "cf6fb0a3b62556f9b21d0d72d171d322e90dcc3f",
+    "bytes": 8435968,
+    "sha256": "40484f7f753bdeb508a90c1d1d69b07bd4e3dce851235109a812223a1a9241a9"
+  },
+  {
+    "package": "ngspice--ngspice",
+    "material": "distribution",
+    "file": "ngspice--ngspice.zip",
+    "upstream_url": "https://codeload.github.com/ngspice/ngspice/zip/HEAD",
+    "commit": "a80f6e3e95d51534905b1f23410a951802666656",
+    "bytes": 15362034,
+    "sha256": "9e036a4772359f9db14dce81f38abd21a15b8561941f66c301124a25fc49ff87"
+  },
+  {
+    "package": "ra3xdh--qucs_s",
+    "material": "distribution",
+    "file": "ra3xdh--qucs_s.zip",
+    "upstream_url": "https://codeload.github.com/ra3xdh/qucs_s/zip/HEAD",
+    "commit": "8547af3d71a9071b7a09920b5375397ffda518db",
+    "bytes": 5315454,
+    "sha256": "0adffe5086533de01f50487b3545e7e972bdfeef331ca553b767de581e6a4ba4"
+  },
+  {
+    "package": "RTimothyEdwards--magic",
+    "material": "distribution",
+    "file": "RTimothyEdwards--magic.zip",
+    "upstream_url": "https://codeload.github.com/RTimothyEdwards/magic/zip/HEAD",
+    "commit": "52118ab723b9cf509012610d4c58d07a348740ea",
+    "bytes": 4850091,
+    "sha256": "747c1027a77b073961a9d1dbf0aa85df363c201ca9a6b999b677a094c71adfeb"
+  },
+  {
+    "package": "RTimothyEdwards--netgen",
+    "material": "distribution",
+    "file": "RTimothyEdwards--netgen.zip",
+    "upstream_url": "https://codeload.github.com/RTimothyEdwards/netgen/zip/HEAD",
+    "commit": "3ff22751abd60b45259dc672c7d03e043b25a7c8",
+    "bytes": 653059,
+    "sha256": "3b05736ffc553379ddc0d45954fde8ca96571f271dd7d535c6d4961c2105486b"
+  },
+  {
+    "package": "scikit-rf--scikit-rf",
+    "material": "distribution",
+    "file": "scikit-rf--scikit-rf.zip",
+    "upstream_url": "https://codeload.github.com/scikit-rf/scikit-rf/zip/HEAD",
+    "commit": "6905f71971bddc4a28978b273cbdae44ebc6fbdb",
+    "bytes": 32593593,
+    "sha256": "e8f44a3ac167d6812a4ea11eef7e9b5a2752023616241ff9d77b65c5f8303721"
+  },
+  {
+    "package": "StefanSchippers--xschem",
+    "material": "distribution",
+    "file": "StefanSchippers--xschem.zip",
+    "upstream_url": "https://codeload.github.com/StefanSchippers/xschem/zip/HEAD",
+    "commit": "d319e03f1ad56d98e1d4d61c42a822f25c6224be",
+    "bytes": 17118969,
+    "sha256": "a75f343ce90c398b2d162e4bfe5b286b2a5a2c2651a0cb1201eb1a52d5ca1cab"
+  },
+  {
+    "package": "steveicarus--iverilog",
+    "material": "distribution",
+    "file": "steveicarus--iverilog.zip",
+    "upstream_url": "https://codeload.github.com/steveicarus/iverilog/zip/HEAD",
+    "commit": "c6be13f645a5d30572b10274d31c9acda6aa5707",
+    "bytes": 7199261,
+    "sha256": "11f1badc68b85b51ad7b96b0f1ac7bb970aad5f19711ea39befb7bfcdaa6070c"
+  },
+  {
+    "package": "The-OpenROAD-Project--OpenROAD",
+    "material": "distribution",
+    "file": "The-OpenROAD-Project--OpenROAD.zip",
+    "upstream_url": "https://codeload.github.com/The-OpenROAD-Project/OpenROAD/zip/HEAD",
+    "commit": "ec1504d8fc08420a09cfb1d4c20e59766fb81655",
+    "bytes": 351402619,
+    "sha256": "a69e8700064bd0ee2e3fcfbe4e473808e54bffc0504bf33b897e59d75e40a7b2"
+  },
+  {
+    "package": "The-OpenROAD-Project--OpenSTA",
+    "material": "distribution",
+    "file": "The-OpenROAD-Project--OpenSTA.zip",
+    "upstream_url": "https://codeload.github.com/The-OpenROAD-Project/OpenSTA/zip/HEAD",
+    "commit": "ed5a353deed01ac6c267700bb0afbc427060d210",
+    "bytes": 96565755,
+    "sha256": "f4137549fc02ce2e457c3c6b395a6d17066e60e51ea4ef1c7647d59c06bc4156"
+  },
+  {
+    "package": "thliebig--CSXCAD",
+    "material": "distribution",
+    "file": "thliebig--CSXCAD.zip",
+    "upstream_url": "https://codeload.github.com/thliebig/CSXCAD/zip/HEAD",
+    "commit": "73188ecef7c8b3719e3b38f70c90dd97bd568578",
+    "bytes": 650227,
+    "sha256": "8b3b9d79f7684f7a917461f0f04b73976dff8e9154bba51160d872102ab65838"
+  },
+  {
+    "package": "thliebig--openEMS",
+    "material": "distribution",
+    "file": "thliebig--openEMS.zip",
+    "upstream_url": "https://codeload.github.com/thliebig/openEMS/zip/HEAD",
+    "commit": "39529dbe0adb3b45b31361c440159606ac582396",
+    "bytes": 19117813,
+    "sha256": "4f68c5deda4635755276873d2d761eaf98c9dd61ac74e71694d25455b5f3bbc7"
+  },
+  {
+    "package": "vendor--adi-power-studio",
+    "material": "distribution",
+    "file": "adi-power-studio-v1-5-4-0-setup.exe",
+    "upstream_url": "https://www.analog.com/media/en/evaluation-boards-kits/evaluation-software/adi-power-studio-v1-5-4-0-setup.exe",
+    "bytes": 35413562,
+    "sha256": "e5709c79942ad879b5b74b6dd139b921fb42f6916bcf926f8861e0bc44ba398d"
+  },
+  {
+    "package": "vendor--adisimclk",
+    "material": "distribution",
+    "file": "ADIsimCLK_setup.zip",
+    "upstream_url": "https://www.analog.com/media/en/engineering-tools/design-tools/ADIsimCLK_setup.zip",
+    "bytes": 15588885,
+    "sha256": "3ac662d98cac213bd7841d8b8b36ab1b20472830eef9315ac458105f162b2686"
+  },
+  {
+    "package": "vendor--adisimpll",
+    "material": "distribution",
+    "file": "adisimpll-v5-90-03-setup.zip",
+    "upstream_url": "https://www.analog.com/media/en/engineering-tools/design-tools/adisimpll-v5-90-03-setup.zip",
+    "bytes": 16921461,
+    "sha256": "fb41c6b06b6f85f43dffb055dd930275aebdaf5680c8a3ad8509dfbcdb4865a2"
+  },
+  {
+    "package": "vendor--adisimrf",
+    "material": "distribution",
+    "file": "setup.exe",
+    "upstream_url": "https://adisimrf.download.analog.com/ADISimRF/setup.exe",
+    "bytes": 518656,
+    "sha256": "52386e29209dcb5e46a3f5d54a952fb44d00c17dba5bddd62ff656d406bc2b9c"
+  },
+  {
+    "package": "vendor--ansys-desktop",
+    "material": "vendor documentation",
+    "file": "upstream.html",
+    "upstream_url": "https://www.ansys.com/academic/students/ansys-electronics-desktop-student",
+    "bytes": 1076778,
+    "sha256": "04cfd2dc9687a24c547ac380f2d8d515df945b79f685d6229e455f614c96bdd0"
+  },
+  {
+    "package": "vendor--ansys-siwave",
+    "material": "vendor documentation",
+    "file": "upstream.html",
+    "upstream_url": "https://www.ansys.com/products/electronics/ansys-siwave",
+    "bytes": 1119785,
+    "sha256": "b42e844af2f274426dcaba2ac31e9b110ad371f6a7452ad1610f4498dab6bc8f"
+  },
+  {
+    "package": "vendor--cadence-clarity",
+    "material": "vendor documentation",
+    "file": "upstream.html",
+    "upstream_url": "https://www.cadence.com/en_US/home/tools/system-analysis/em-solver/clarity.html",
+    "bytes": 282642,
+    "sha256": "80c01e02f6f50bd8ae2d75407e1fd1dacecf28e3c884ef0a0e06bdf6e2807b2b"
+  },
+  {
+    "package": "vendor--cadence-sigrity",
+    "material": "vendor documentation",
+    "file": "sigrity-powersi-extraction-best-practices-an.pdf",
+    "upstream_url": "https://www.cadence.com/en_US/home/tools/sigrity-x.html",
+    "bytes": 2646368,
+    "sha256": "6310631f8d3d699908cf0aa8563fc753af575ac640dbbab5f3b121816e2f206b"
+  },
+  {
+    "package": "vendor--keysight-ads",
+    "material": "vendor documentation",
+    "file": "SIPro_and_PIPro.pdf",
+    "upstream_url": "https://www.keysight.com/us/en/lib/software-detail/computer-software/pathwave-advanced-design-system-ads-software-2212036.html",
+    "bytes": 4771112,
+    "sha256": "44a73c3412412925f0c275c555bd0896c65f85848bb87e02a535c8b5b0ef8a72"
+  },
+  {
+    "package": "vendor--ltpowercad-planner",
+    "material": "distribution",
+    "file": "LTpowerCADII.zip",
+    "upstream_url": "https://ltpowercad.analog.com/software/LTpowerCADII.zip",
+    "bytes": 620995251,
+    "sha256": "5106fb7e707f8b6319132d4ddc9ce89aad0a85f1bf68ae723ebfdb69f8c1ec09"
+  },
+  {
+    "package": "vendor--ltpowerplay",
+    "material": "distribution",
+    "file": "setupltpowerplay.exe",
+    "upstream_url": "https://ltpowerplay.analog.com/downloads/first_time_installer/setupltpowerplay.exe",
+    "bytes": 55668336,
+    "sha256": "337addf834fea6cca889945a8d7a6b8f3bbe24a6c0896eb24a2a1434d055c50c"
+  },
+  {
+    "package": "vendor--ltspice",
+    "material": "distribution",
+    "file": "LTspice64.msi",
+    "upstream_url": "https://ltspice.analog.com/software/LTspice64.msi",
+    "bytes": 141890560,
+    "sha256": "33b68384da4b8133c31867097374a1dab3e7b86040544a0d2f2e5ca7385e2e20"
+  },
+  {
+    "package": "vendor--polar",
+    "material": "distribution",
+    "file": "Si9000e_2023_v23_09_21.zip",
+    "upstream_url": "https://www.polarinstruments.com/Si9000/2309/Si9000e_2023_v23_09_21.zip",
+    "bytes": 19528242,
+    "sha256": "bea91f37f7892bab0b9c84e05d7f2acadfc0356db2b38a06c33b55d4f91ca3db"
+  },
+  {
+    "package": "vendor--precision-studio",
+    "material": "vendor documentation",
+    "file": "upstream.html",
+    "upstream_url": "https://tools.analog.com/",
+    "bytes": 334,
+    "sha256": "4f1bfa8fbc3d20e2cc8d8525e82058e482c2c5bd7dfa27b0814dd514c3c91c07"
+  },
+  {
+    "package": "vendor--saturn",
+    "material": "vendor documentation",
+    "file": "upstream.html",
+    "upstream_url": "https://www.saturnpcb.com/saturn-pcb-toolkit/",
+    "bytes": 341080,
+    "sha256": "d9d750daf60f23018f2d209ef0ad45fe666eb1a36939937679b000305d3838d4"
+  },
+  {
+    "package": "vendor--siemens-hyperlynx",
+    "material": "vendor documentation",
+    "file": "upstream.html",
+    "upstream_url": "https://eda.sw.siemens.com/en-US/pcb/hyperlynx/",
+    "bytes": 111097,
+    "sha256": "2f691482caea260e35b4725e646ba13d619547cd8ea4beaf91176d8b7b68e45d"
+  },
+  {
+    "package": "vendor--simplis",
+    "material": "distribution",
+    "file": "Elements-setup.exe",
+    "upstream_url": "https://djiwkrplv14xj.cloudfront.net/Elements-setup.exe",
+    "bytes": 115938248,
+    "sha256": "929120dee9aa3882cb6d9bd3ba2fa1d8586b13af77afec801a15a2ee73b282f6"
+  },
+  {
+    "package": "vendor--ti-engineer-calc",
+    "material": "vendor documentation",
+    "file": "upstream.html",
+    "upstream_url": "https://www.ti.com/tool/ANALOG-ENGINEER-CALC",
+    "bytes": 1836573,
+    "sha256": "e8cc540e7d162557c73ce1d30e0323ce43f287fb9e84ce81ac533aa70bc9d918"
+  },
+  {
+    "package": "vendor--ti-filter",
+    "material": "vendor documentation",
+    "file": "upstream.html",
+    "upstream_url": "https://webench.ti.com/filter-design-tool/filter-type",
+    "bytes": 5398,
+    "sha256": "c5c3a0dd3c457f63de2e8d4168c4be20d7c482c45339b4102b38ac9d9a565838"
+  },
+  {
+    "package": "vendor--ti-powerstage",
+    "material": "vendor documentation",
+    "file": "upstream.html",
+    "upstream_url": "https://www.ti.com/tool/download/POWERSTAGE-DESIGNER",
+    "bytes": 21665,
+    "sha256": "a872614fb353f0c470990e0a7b89e390fa85b87b5c20eb2983a10c114ab06e35"
+  },
+  {
+    "package": "vendor--ti-pspice",
+    "material": "vendor documentation",
+    "file": "upstream.html",
+    "upstream_url": "https://www.ti.com/tool/PSPICE-FOR-TI",
+    "bytes": 107660,
+    "sha256": "86a0b0927bb9c687b6d583c69c417e816388f15a788335618a4714238bd1833f"
+  },
+  {
+    "package": "vendor--ti-tina",
+    "material": "distribution",
+    "file": "sloc242c.zip",
+    "upstream_url": "https://dr-download.ti.com/design-tools-simulation/simulation-tool/MD-1D8ewk4hzV/01.00.00.0C/sloc242c.zip",
+    "bytes": 90162547,
+    "sha256": "b72f7054b07b9b5782d8300fd21e281eed510f6d9c29f56137383ee66bb98ca6"
+  },
+  {
+    "package": "vendor--ti-webench",
+    "material": "vendor documentation",
+    "file": "upstream.html",
+    "upstream_url": "https://www.ti.com/tool/WEBENCH-CIRCUIT-DESIGNER",
+    "bytes": 59466,
+    "sha256": "899c5de5ede9df7c9bc10d1a1cc97b3ed0b3cf142d80cb39670bf1ef1719359a"
+  },
+  {
+    "package": "verilator--verilator",
+    "material": "distribution",
+    "file": "verilator--verilator.zip",
+    "upstream_url": "https://codeload.github.com/verilator/verilator/zip/HEAD",
+    "commit": "9cc4d2c195ce26dbb23060875766aa371846ea10",
+    "bytes": 14272355,
+    "sha256": "7e78cddcc319fbb51e4756391c4db407e968dd3a2212a88de60d4e139fb5f3de"
+  },
+  {
+    "package": "verilog-to-routing--vtr-verilog-to-routing",
+    "material": "distribution",
+    "file": "verilog-to-routing--vtr-verilog-to-routing.zip",
+    "upstream_url": "https://codeload.github.com/verilog-to-routing/vtr-verilog-to-routing/zip/HEAD",
+    "commit": "50dce5b6c08bb3ff76698bbd20f26472c6e3396f",
+    "bytes": 127037551,
+    "sha256": "5c678f9c53846d16d2d691db5ac13d422e46ccbda3a475e2852e7e1110c9fe47"
+  },
+  {
+    "package": "YosysHQ--nextpnr",
+    "material": "distribution",
+    "file": "YosysHQ--nextpnr.zip",
+    "upstream_url": "https://codeload.github.com/YosysHQ/nextpnr/zip/HEAD",
+    "commit": "ff473630dce6f4bd4859f1bdff397eec428ab160",
+    "bytes": 4221508,
+    "sha256": "19819278b89d6328bc3a2eaca63f0d7c43956891ec9e3a8c7747d223a9c07436"
+  },
+  {
+    "package": "YosysHQ--sby",
+    "material": "distribution",
+    "file": "YosysHQ--sby.zip",
+    "upstream_url": "https://codeload.github.com/YosysHQ/sby/zip/HEAD",
+    "commit": "b21f778333efc1e7c33fe22b56d43f87e4f759d4",
+    "bytes": 252692,
+    "sha256": "57a817b13653842720cb6bac99ad4ba889d7973f8734c0095702d1893e406372"
+  },
+  {
+    "package": "YosysHQ--yosys",
+    "material": "distribution",
+    "file": "YosysHQ--yosys.zip",
+    "upstream_url": "https://codeload.github.com/YosysHQ/yosys/zip/HEAD",
+    "commit": "bc7e35f27133e965440d3a3ae6bd818ad71de735",
+    "bytes": 5134777,
+    "sha256": "f5d8d52e2e6e0f82d3cc56dc5c99492a737c69ab5c6c24632488f114a18dc971"
+  }
+]

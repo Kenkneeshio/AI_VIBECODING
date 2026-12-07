@@ -1,0 +1,18 @@
+{
+  "mode": "optimize",
+  "altium": {"write_back": true},
+  "required": ["layout"],
+  "optimizer": {
+    "max_iterations": 2,
+    "width_mode": "in_place",
+    "width_steps_mm": {"NetLED1_1": [0.5]},
+    "goals": {"max_dc_drop_v": 0.000012}
+  },
+  "analyses": {
+    "spice": false,
+    "copper_um": 35,
+    "trace_dc": [
+      {"net": "NetLED1_1", "source_pad": "R4.1", "loads_a": {"LED1.1": 0.005}, "max_drop_v": 0.000012}
+    ]
+  }
+}

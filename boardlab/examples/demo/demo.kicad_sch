@@ -1,0 +1,462 @@
+(kicad_sch (version 20250114) (generator eeschema) (generator_version "9.0") (uuid "48731098-1a7e-53b1-972d-3852350e83b3") (paper "A4") (title_block (title "First-order RC low-pass filter")) (lib_symbols
+	(symbol "Connector_Generic:Conn_01x03"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 0 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_01x03_1_1"
+			(rectangle
+				(start -1.27 3.81)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)
+(symbol (lib_id "Connector_Generic:Conn_01x03") (at 76.2 76.2 0) (unit 1) (exclude_from_sim yes) (in_bom yes) (on_board yes) (dnp no) (uuid "c5742951-68ef-5a1a-9c68-a57deccace7d") (property "Reference" "J1" (at 82.2 74.7 0) (effects (font (size 1.27 1.27)) )) (property "Value" "Signal" (at 82.2 77.7 0) (effects (font (size 1.27 1.27)) )) (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" (at 76.2 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "745bf076-4091-5c13-aef4-f8ea2ff77cc3")) (pin "2" (uuid "d468aa2c-36e5-5418-b2fe-ab5879b913de")) (pin "3" (uuid "db185459-43c2-595d-a580-5d1b22b0563a")) (instances (project "demo" (path "/48731098-1a7e-53b1-972d-3852350e83b3" (reference "J1") (unit 1)))))
+(wire (pts (xy 71.1200 73.6600) (xy 63.5000 73.6600)) (stroke (width 0) (type default)) (uuid "2e0fe33b-0d76-5ffe-b5c7-3b6ae1f9d0bd"))
+(global_label "IN" (shape bidirectional) (at 63.5000 73.6600 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "263e6d87-2e81-5ca0-86f4-44efca70cadd"))
+(wire (pts (xy 71.1200 76.2000) (xy 63.5000 76.2000)) (stroke (width 0) (type default)) (uuid "f6e59712-c92f-5fc4-a2e4-cfbcb0f5db32"))
+(global_label "OUT" (shape bidirectional) (at 63.5000 76.2000 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6f914bfa-1412-5d4c-96aa-1ffe7bc961b5"))
+(wire (pts (xy 71.1200 78.7400) (xy 63.5000 78.7400)) (stroke (width 0) (type default)) (uuid "2a0298be-48c7-5f87-ac7b-a4da688f1298"))
+(global_label "GND" (shape bidirectional) (at 63.5000 78.7400 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "0e1a7be4-85dd-5846-8d1f-4f56cdb8dae7"))
+(symbol (lib_id "Device:R") (at 109.22 76.2 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "48688dbd-7ef6-5de1-9d26-27a04df8c718") (property "Reference" "R1" (at 115.22 74.7 0) (effects (font (size 1.27 1.27)) )) (property "Value" "1k" (at 115.22 77.7 0) (effects (font (size 1.27 1.27)) )) (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 109.22 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "84fa73e1-9aac-5135-bb08-7c91486b5ba1")) (pin "2" (uuid "600b32a1-1788-59df-b1df-03f81f947593")) (instances (project "demo" (path "/48731098-1a7e-53b1-972d-3852350e83b3" (reference "R1") (unit 1)))))
+(wire (pts (xy 109.2200 72.3900) (xy 109.2200 68.5800)) (stroke (width 0) (type default)) (uuid "e27243e4-673f-5d7b-b989-3d746341cedb"))
+(wire (pts (xy 109.2200 68.5800) (xy 105.4100 68.5800)) (stroke (width 0) (type default)) (uuid "b3fdbc29-2b44-5f31-b4a3-581bbcbb47b2"))
+(global_label "IN" (shape bidirectional) (at 105.4100 68.5800 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "514cbad4-a5df-5439-86ec-7484af3e30a9"))
+(wire (pts (xy 109.2200 80.0100) (xy 109.2200 83.8200)) (stroke (width 0) (type default)) (uuid "6e0ed0db-297b-5660-8aae-f2d54a30caf0"))
+(wire (pts (xy 109.2200 83.8200) (xy 105.4100 83.8200)) (stroke (width 0) (type default)) (uuid "9e856d02-ab02-5334-847f-c5390f40ff1e"))
+(global_label "OUT" (shape bidirectional) (at 105.4100 83.8200 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "23bf4b83-8696-5682-b177-8ca8154e778d"))
+(symbol (lib_id "Device:C") (at 134.62 76.2 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "85add85f-c0ec-5215-8b52-284841e8481c") (property "Reference" "C1" (at 140.62 74.7 0) (effects (font (size 1.27 1.27)) )) (property "Value" "100n" (at 140.62 77.7 0) (effects (font (size 1.27 1.27)) )) (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 134.62 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "ca535110-c8d6-5872-9f63-f0a7eecd982e")) (pin "2" (uuid "945580dc-ec54-521d-a89a-73b3fa36119e")) (instances (project "demo" (path "/48731098-1a7e-53b1-972d-3852350e83b3" (reference "C1") (unit 1)))))
+(wire (pts (xy 134.6200 72.3900) (xy 134.6200 68.5800)) (stroke (width 0) (type default)) (uuid "41d736de-862a-5612-9a1c-d33ee820c326"))
+(wire (pts (xy 134.6200 68.5800) (xy 130.8100 68.5800)) (stroke (width 0) (type default)) (uuid "5dfb2dbe-631b-5bdf-97c7-3559daa8e8b4"))
+(global_label "OUT" (shape bidirectional) (at 130.8100 68.5800 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "a076b836-3b25-5b6e-b6d8-7a70846a18e7"))
+(wire (pts (xy 134.6200 80.0100) (xy 134.6200 83.8200)) (stroke (width 0) (type default)) (uuid "ed79f763-1ee2-5f04-a5f2-aca2a3bb3a08"))
+(wire (pts (xy 134.6200 83.8200) (xy 130.8100 83.8200)) (stroke (width 0) (type default)) (uuid "8b88c65a-91f4-5434-8397-57df97e5632c"))
+(global_label "GND" (shape bidirectional) (at 130.8100 83.8200 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ecc23604-a758-54b8-9fe9-b9b87fb90581"))
+(text "RC low-pass filter    |    1 kOhm / 100 nF" (exclude_from_sim no) (at 62.23 52.07 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "be1ff084-82af-5d06-a9dd-a29aed4aeee2"))
+(text "Vdrive IN GND DC 1 AC 1\n.ac dec 30 10 100k\n.print ac vm(OUT)" (exclude_from_sim no) (at 62.23 102.87 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "059a034d-263e-5189-9c0b-4524d19bdd17"))
+(sheet_instances (path "/" (page "1")))
+(embedded_fonts no)
+)

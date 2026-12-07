@@ -1,0 +1,41 @@
+{
+  "source": "https://github.com/DRSDavidSoft/USB-to-Serial_CH340G/tree/5033bc499a2ebcdd0ae80a7480a90e94c7ca5b8f",
+  "revision": "5033bc499a2ebcdd0ae80a7480a90e94c7ca5b8f",
+  "files": [
+    {
+      "file": "LICENSE",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "git_blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "url": "https://raw.githubusercontent.com/DRSDavidSoft/USB-to-Serial_CH340G/5033bc499a2ebcdd0ae80a7480a90e94c7ca5b8f/LICENSE"
+    },
+    {
+      "file": "README.md",
+      "bytes": 5345,
+      "sha256": "498fa8bdf65c62530f7583ca532503ef008a0903c315a24c6e57df09c27ec89d",
+      "git_blob": "8ae067879bcb6777ac0c5041e35856e13d7fa161",
+      "url": "https://raw.githubusercontent.com/DRSDavidSoft/USB-to-Serial_CH340G/5033bc499a2ebcdd0ae80a7480a90e94c7ca5b8f/README.md"
+    },
+    {
+      "file": "USB_Serial_CH340G.PcbDoc",
+      "bytes": 1561088,
+      "sha256": "8e565e33d9316c4bb3149ddd458f5ed65884f7272a2f37cb7eaa53e99f3769a4",
+      "git_blob": "6792fe01b7152ea197c5b036775ae1bea4410812",
+      "url": "https://raw.githubusercontent.com/DRSDavidSoft/USB-to-Serial_CH340G/5033bc499a2ebcdd0ae80a7480a90e94c7ca5b8f/USB_Serial_CH340G.PcbDoc"
+    },
+    {
+      "file": "USB_Serial_CH340G.PrjPcb",
+      "bytes": 35810,
+      "sha256": "ccfef212ec93eba8b3a61908435d2da208ed7e32fe8ccd0853711e7aef4b51b3",
+      "git_blob": "ded0a7ec3f1d96e869a25f3aabeebcf8f0115a34",
+      "url": "https://raw.githubusercontent.com/DRSDavidSoft/USB-to-Serial_CH340G/5033bc499a2ebcdd0ae80a7480a90e94c7ca5b8f/USB_Serial_CH340G.PrjPcb"
+    },
+    {
+      "file": "USB_Serial_CH340G.SchDoc",
+      "bytes": 125440,
+      "sha256": "9664929b84991a4a6d600a319b8ee99d2d5f8b3c7f1c4565b7001534a01f9e68",
+      "git_blob": "594bd66a85f5dea0f6171829547ed9ed4679d1b5",
+      "url": "https://raw.githubusercontent.com/DRSDavidSoft/USB-to-Serial_CH340G/5033bc499a2ebcdd0ae80a7480a90e94c7ca5b8f/USB_Serial_CH340G.SchDoc"
+    }
+  ]
+}

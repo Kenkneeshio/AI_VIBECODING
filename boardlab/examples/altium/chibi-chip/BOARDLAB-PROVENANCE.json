@@ -1,0 +1,34 @@
+{
+  "source": "https://github.com/chibitronics/ltc-chibichip-hardware/tree/8516df2cd62a80136ce3602cf4cf32ea82bea275",
+  "revision": "8516df2cd62a80136ce3602cf4cf32ea82bea275",
+  "files": [
+    {
+      "file": "01micro.SchDoc",
+      "bytes": 474624,
+      "sha256": "284aad19e5358154646cfb72c406c15e6409d26c2bf20fec7571d0163a6107b8",
+      "git_blob": "3390e279c028fd61e66122898c98b3de96ed6d21",
+      "url": "https://raw.githubusercontent.com/chibitronics/ltc-chibichip-hardware/8516df2cd62a80136ce3602cf4cf32ea82bea275/01micro.SchDoc"
+    },
+    {
+      "file": "README.md",
+      "bytes": 896,
+      "sha256": "5348f3cedca08e5cba43d0ac0e27386c5c2ab459f0e505f0a8a9aef307d340f5",
+      "git_blob": "a53961d4f3affe819bdb8039cbafc52453c380ac",
+      "url": "https://raw.githubusercontent.com/chibitronics/ltc-chibichip-hardware/8516df2cd62a80136ce3602cf4cf32ea82bea275/README.md"
+    },
+    {
+      "file": "micro-ltc-pvt1.PrjPcb",
+      "bytes": 74626,
+      "sha256": "beda2ac1e9ed5a5d60589795460b3a8d61b88cfee65b1146ce1ed62252ae1334",
+      "git_blob": "f15abcbda82ea858a84124637952c00265a9a50e",
+      "url": "https://raw.githubusercontent.com/chibitronics/ltc-chibichip-hardware/8516df2cd62a80136ce3602cf4cf32ea82bea275/micro-ltc-pvt1.PrjPcb"
+    },
+    {
+      "file": "micro-ltc-pvt1g.PcbDoc",
+      "bytes": 4545024,
+      "sha256": "c9a9128cc91b4601c9c5639efc9d195ec35facf5e430e9955d9c19230b1f8371",
+      "git_blob": "bf327023823b851eed63cf48373617e1023d2e61",
+      "url": "https://raw.githubusercontent.com/chibitronics/ltc-chibichip-hardware/8516df2cd62a80136ce3602cf4cf32ea82bea275/micro-ltc-pvt1g.PcbDoc"
+    }
+  ]
+}

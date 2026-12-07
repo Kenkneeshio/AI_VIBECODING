@@ -1,0 +1,50 @@
+{
+  "mask_status": "pass",
+  "lines": [
+    {
+      "hz": 1000000000.0,
+      "distance_m": 3.0,
+      "port_spectrum_abs": 7.185792167177688e-15,
+      "transfer_v_per_m_per_a": 0.027024225213568568,
+      "theta_deg": 90.0,
+      "phi_deg": 180.0,
+      "current_rms_a": 0.0001,
+      "dbuv_m": 8.63506503101182,
+      "coarse_dbuv_m": 8.673586266666309,
+      "limit_dbuv_m": 65,
+      "margin_db": 56.36493496898818,
+      "worst_mesh_margin_db": 56.326413733333695,
+      "mesh_delta_db": 0.038521235654489686
+    },
+    {
+      "hz": 1500000000.0,
+      "distance_m": 3.0,
+      "port_spectrum_abs": 2.4972694548809292e-14,
+      "transfer_v_per_m_per_a": 0.059817712521517845,
+      "theta_deg": 30.0,
+      "phi_deg": 210.0,
+      "current_rms_a": 0.0001,
+      "dbuv_m": 15.536596024699367,
+      "coarse_dbuv_m": 16.562298219909653,
+      "limit_dbuv_m": 65,
+      "margin_db": 49.463403975300636,
+      "worst_mesh_margin_db": 48.43770178009035,
+      "mesh_delta_db": 1.0257021952102865
+    },
+    {
+      "hz": 2000000000.0,
+      "distance_m": 3.0,
+      "port_spectrum_abs": 6.196636677806755e-15,
+      "transfer_v_per_m_per_a": 0.197735947127487,
+      "theta_deg": 15.0,
+      "phi_deg": 240.0,
+      "current_rms_a": 0.0001,
+      "dbuv_m": 25.921712568870706,
+      "coarse_dbuv_m": 27.67894406505215,
+      "limit_dbuv_m": 65,
+      "margin_db": 39.0782874311293,
+      "worst_mesh_margin_db": 37.32105593494785,
+      "mesh_delta_db": 1.7572314961814417
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+RC low-pass filter | 1 V small-signal source at J1 pin 1
+Vdrive IN 0 DC 1 AC 1
+R1 IN OUT 1k
+C1 OUT 0 100n
+.ac dec 30 10 100k
+.print ac vm(OUT)
+.end

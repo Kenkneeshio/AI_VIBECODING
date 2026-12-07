@@ -1,0 +1,40 @@
+{
+  "stage": "routing",
+  "required": [
+    "layout",
+    "placement"
+  ],
+  "analyses": {
+    "spice": false
+  },
+  "optimizer": {
+    "max_iterations": 5,
+    "goals": {
+      "max_pin_span_mm": 126.925
+    }
+  },
+  "placement": {
+    "locked": [
+      "TP2",
+      "J1",
+      "J2"
+    ],
+    "movable": {
+      "TP1": {
+        "positions_mm": [
+          [
+            109,
+            86
+          ],
+          [
+            110,
+            86
+          ]
+        ],
+        "rotations_deg": [
+          0
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "connections": [{"pad":"EP1.1","net":"GND","layer":"F.Cu","style":"thermal","thermal_gap_mm":0.35,"thermal_spoke_mm":0.32,"min_spokes":4}],
+  "arrays": [
+    {"name":"pad-cooling","kind":"thermal","net":"GND","anchor_pad":"EP1.1","plane_layer":"B.Cu","reference_pad":"TP1.1",
+     "rows":2,"columns":2,"pitch_x_mm":0.85,"pitch_y_mm":0.85,"diameter_mm":0.60,"drill_mm":0.30,
+     "min_vias":4,"max_vias":9,"min_pitch_mm":0.7,"max_pitch_mm":1.3,"max_radius_mm":1.5},
+    {"name":"ground-fence","kind":"stitch","net":"GND","anchor_pad":"TP1.1","plane_layer":"B.Cu","other_plane_layer":"F.Cu","reference_pad":"TP1.1","other_reference_pad":"TP1.1",
+     "rows":1,"columns":3,"pitch_x_mm":1.3,"pitch_y_mm":1.3,"offset_y_mm":3.0,
+     "diameter_mm":0.65,"drill_mm":0.30,"min_vias":3,"max_vias":5,"min_pitch_mm":1.0,"max_pitch_mm":1.5,"max_radius_mm":4.3}
+  ],
+  "limits": [
+    {"net":"DATA","kind":"signal_transition","min":2,"max":2},
+    {"net":"GND","kind":"thermal","min":4,"max":9},
+    {"net":"GND","kind":"stitch","min":3,"max":5},
+    {"net":"GND","kind":"all","min":7,"max":14}
+  ],
+  "variants": {"dense":{"pad-cooling":{"rows":3,"columns":3},"ground-fence":{"columns":5,"pitch_x_mm":1.15}}}
+}

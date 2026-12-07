@@ -1,0 +1,59 @@
+(footprint "KelvinContact"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -2 0)
+		(layer "F.SilkS")
+		(uuid "1b133c81-2672-54e3-bd50-12d4e5e7b353")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "KelvinContact"
+		(at 0 2 0)
+		(layer "F.Fab")
+		(uuid "63b11bca-5a5a-578d-8204-d316391c3c9e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7a7d9273-f064-48d9-9a6f-50ab6dcb03ca")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3ddfdd56-98dc-4046-ad4b-bf67c1b9b8f6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 0 0)
+		(size 0.2 2)
+		(layers "F.Cu" "F.Mask")
+		(uuid "b0b4a29c-6475-5e92-91a6-cc16914f27fb")
+	)
+	(embedded_fonts no)
+)

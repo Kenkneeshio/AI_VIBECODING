@@ -1,0 +1,113 @@
+{
+  "status": "verified",
+  "documents": {
+    "pcb": {
+      "status": "verified",
+      "sha256": "3fc766b13154b5f071f76138788103f877d3232c6febad3b4bcc7c8538653204",
+      "verification": {
+        "status": "pass",
+        "format": "Altium Designer binary PcbDoc",
+        "source": "../ch340g/USB_Serial_CH340G.PcbDoc",
+        "output": "USB_Serial_CH340G.PcbDoc",
+        "source_sha256": "8e565e33d9316c4bb3149ddd458f5ed65884f7272a2f37cb7eaa53e99f3769a4",
+        "output_sha256": "3fc766b13154b5f071f76138788103f877d3232c6febad3b4bcc7c8538653204",
+        "edits": [
+          {
+            "uuid": "28f1af97-15a3-443d-8850-f50cc4b607e2",
+            "section": "Tracks6",
+            "record": 387,
+            "net": "NetLED1_1",
+            "layer": "F.Cu",
+            "before_width_mm": 0.39999999999999997,
+            "after_width_mm": 0.5
+          }
+        ],
+        "streams": {
+          "source_sha256": "8e565e33d9316c4bb3149ddd458f5ed65884f7272a2f37cb7eaa53e99f3769a4",
+          "output_sha256": "3fc766b13154b5f071f76138788103f877d3232c6febad3b4bcc7c8538653204",
+          "stream_count": 115,
+          "unchanged_stream_count": 114,
+          "changed_streams": [
+            {
+              "path": [
+                "Tracks6",
+                "Data"
+              ],
+              "before_bytes": 33804,
+              "after_bytes": 33804,
+              "before_sha256": "b84f6eebd8f7335c21646f49acd8bd7c5a2ea8f2d4ee37bb88feb492836dcdda",
+              "after_sha256": "6ac96c6a2ae4e02b8f439be8f7bf94209f85376b4e397d2f38fdf57c5f18e093"
+            }
+          ]
+        },
+        "roundtrip": {
+          "geometry_matches_selected": true,
+          "coarse_nm_tolerance": 60,
+          "source_drc_findings": 263,
+          "selected_drc_findings": 263,
+          "native_reread_drc_findings": 263,
+          "new_drc_findings": 0,
+          "source_opens": 0,
+          "selected_opens": 0,
+          "native_reread_opens": 0,
+          "stored_pours_preserved": true,
+          "selected_pours_unchanged": true
+        },
+        "limitations": [
+          "Verified by KiCad's independent Altium importer and KiCad DRC. Native Altium Designer DRC was not run.",
+          "Existing top/bottom unlocked routed segments and circular arcs support source-mapped width edits. Refilled KiCad zones or other design changes require separate native translation."
+        ]
+      }
+    },
+    "schematic": {
+      "status": "verified",
+      "sha256": "a4f6a0a6c8e16af7ee6107a849e27abfb94fa9e502c2669b768367e7b74fb389",
+      "verification": {
+        "source": "../ch340g/USB_Serial_CH340G.SchDoc",
+        "target": "USB_Serial_CH340G.SchDoc",
+        "source_sha256": "9664929b84991a4a6d600a319b8ee99d2d5f8b3c7f1c4565b7001534a01f9e68",
+        "output_sha256": "a4f6a0a6c8e16af7ee6107a849e27abfb94fa9e502c2669b768367e7b74fb389",
+        "changes": [
+          {
+            "ref": "R4",
+            "old": "1.5K",
+            "new": "2.21K",
+            "altium_parameter": "Value",
+            "record_index": 55
+          }
+        ],
+        "storage": {
+          "source_sha256": "9664929b84991a4a6d600a319b8ee99d2d5f8b3c7f1c4565b7001534a01f9e68",
+          "output_sha256": "a4f6a0a6c8e16af7ee6107a849e27abfb94fa9e502c2669b768367e7b74fb389",
+          "stream_count": 3,
+          "unchanged_stream_count": 2,
+          "changed_streams": [
+            {
+              "path": [
+                "FileHeader"
+              ],
+              "before_bytes": 117213,
+              "after_bytes": 117214,
+              "before_sha256": "bf31596c2a3157019e3f8c9e2d58bc8888a6f11c9779d11ce9565dd2d010450f",
+              "after_sha256": "8600cc78d8a0fc8d09ba620da24e91584adfa35d5f1d882b38c88319c7b1a9dd"
+            }
+          ]
+        },
+        "verification": "independent native KiCad XML netlists match in pin membership and values",
+        "verifier": "Eeschema 9.0.7",
+        "matched_components": 18,
+        "matched_nets": 21,
+        "unchanged_child_sheets": [],
+        "reimport_issues": [
+          {
+            "record": "PARAMETER_SET",
+            "sheet": "USB_Serial_CH340G",
+            "count": 1
+          }
+        ]
+      }
+    }
+  },
+  "selected": "USB_Serial_CH340G.PrjPcb",
+  "verification_file": "BoardLab-writeback.json"
+}

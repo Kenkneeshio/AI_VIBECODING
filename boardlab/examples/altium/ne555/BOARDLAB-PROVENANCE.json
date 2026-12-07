@@ -1,0 +1,48 @@
+{
+  "source": "https://github.com/n0ureddine-dev7/LED-Blinker-NE555-Altium/tree/8093d85d85444eca31bfee8f955c92ce310101fd",
+  "revision": "8093d85d85444eca31bfee8f955c92ce310101fd",
+  "files": [
+    {
+      "file": "Altium/Blinker.PcbDoc",
+      "bytes": 281600,
+      "sha256": "9487435adedcd21cd61e5c2cca30e669e2eba5d36bd8d45f7f1f5fa4bb17ba6c",
+      "git_blob": "30457bb932fd6564187c4c18e817871679f2f577",
+      "url": "https://raw.githubusercontent.com/n0ureddine-dev7/LED-Blinker-NE555-Altium/8093d85d85444eca31bfee8f955c92ce310101fd/Altium/Blinker.PcbDoc"
+    },
+    {
+      "file": "Altium/Blinker.SchDoc",
+      "bytes": 50176,
+      "sha256": "d6b3d5c2b656b41b30a5ef237a2d1ff83d8bd4a3e2de71bbf44fc1c093460ee0",
+      "git_blob": "6ac016fb2d7d451031d41ba33b1b1f54811fb618",
+      "url": "https://raw.githubusercontent.com/n0ureddine-dev7/LED-Blinker-NE555-Altium/8093d85d85444eca31bfee8f955c92ce310101fd/Altium/Blinker.SchDoc"
+    },
+    {
+      "file": "Altium/LED_Blinker.BomDoc",
+      "bytes": 8122,
+      "sha256": "3559df7a6f9f51ce793b4d327ade0e4fd7654e6587f7dac674f70036c8da65e7",
+      "git_blob": "06bd2149e638926eea5a0c1eabfe5357e6def4b6",
+      "url": "https://raw.githubusercontent.com/n0ureddine-dev7/LED-Blinker-NE555-Altium/8093d85d85444eca31bfee8f955c92ce310101fd/Altium/LED_Blinker.BomDoc"
+    },
+    {
+      "file": "Altium/LED_Blinker.PrjPcb",
+      "bytes": 30832,
+      "sha256": "826d111ef3ed72dff686f6ca7babe58ea4a1bdfe8d351f777e4d10a4c8d664fc",
+      "git_blob": "295f05c2101f9bd7e55e3f4209a565bd8e1eb0b7",
+      "url": "https://raw.githubusercontent.com/n0ureddine-dev7/LED-Blinker-NE555-Altium/8093d85d85444eca31bfee8f955c92ce310101fd/Altium/LED_Blinker.PrjPcb"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 1067,
+      "sha256": "3f9685aa0a19b7ba87f0146048d4e2a335b5058539e05633d2c7081e96df3c68",
+      "git_blob": "437616ed079fe6405c1ca7ded2194cb1e319397c",
+      "url": "https://raw.githubusercontent.com/n0ureddine-dev7/LED-Blinker-NE555-Altium/8093d85d85444eca31bfee8f955c92ce310101fd/LICENSE"
+    },
+    {
+      "file": "README.md",
+      "bytes": 3557,
+      "sha256": "dbb12ec2a7d653954efd271e69067cebf728e936da470ab3f4bb0159774e21b4",
+      "git_blob": "03c1aee862e3b0d2f49f8de40548b68ab1b5e4f4",
+      "url": "https://raw.githubusercontent.com/n0ureddine-dev7/LED-Blinker-NE555-Altium/8093d85d85444eca31bfee8f955c92ce310101fd/README.md"
+    }
+  ]
+}

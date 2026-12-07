@@ -1,0 +1,77 @@
+{
+  "status": "stage_passed",
+  "stage": "routing",
+  "stop_reason": "targets_met",
+  "goals": {
+    "max_ground_shift_mv": {
+      "target": 0.02,
+      "measured": 0.0050466097072923094,
+      "status": "pass"
+    }
+  },
+  "candidates": [
+    {
+      "candidate": "Baseline",
+      "variant": null,
+      "via_count": 2,
+      "native_drc": {
+        "errors": 0,
+        "unconnected": 0
+      },
+      "via_design_status": "fail",
+      "ki_pi_status": "fail",
+      "board_sha256": "b7fc643d4a7f5baf3e7ccbc46891853bd893f6ca787a4565e96c320d65d61983",
+      "shift_mv": [
+        0.22104942550046608,
+        0.22136020683347715
+      ],
+      "gnd_via_counts": {}
+    },
+    {
+      "candidate": "Candidate 1",
+      "variant": null,
+      "via_count": 9,
+      "native_drc": {
+        "errors": 0,
+        "unconnected": 0
+      },
+      "via_design_status": "pass",
+      "ki_pi_status": "pass",
+      "board_sha256": "8b0be884601517ad079de56d957af36b082dbd95fca40d6e8ac2f45f717d66f3",
+      "shift_mv": [
+        0.053248538735110165,
+        0.05282247466903748
+      ],
+      "gnd_via_counts": {
+        "all": 7,
+        "signal_transition": 0,
+        "thermal": 4,
+        "stitch": 3,
+        "unclassified": 0
+      }
+    },
+    {
+      "candidate": "Candidate 2",
+      "variant": "dense",
+      "via_count": 16,
+      "native_drc": {
+        "errors": 0,
+        "unconnected": 0
+      },
+      "via_design_status": "pass",
+      "ki_pi_status": "pass",
+      "board_sha256": "02a70f073d6df335e707af1bc1c0c5e740028a5c5386437de93cb7d6feb14cd2",
+      "shift_mv": [
+        0.004890919437693802,
+        0.0050466097072923094
+      ],
+      "gnd_via_counts": {
+        "all": 14,
+        "signal_transition": 0,
+        "thermal": 9,
+        "stitch": 5,
+        "unclassified": 0
+      }
+    }
+  ]
+}

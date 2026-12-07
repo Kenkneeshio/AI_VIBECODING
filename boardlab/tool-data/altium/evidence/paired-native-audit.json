@@ -1,0 +1,67 @@
+{
+  "status": "pass",
+  "manifest_sha256": "e15e837151c38b2e844299b0a200f6e97f95bd2131f9402d5424add0fe88655d",
+  "unchanged_files": {
+    "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "USB_Serial_CH340G.PrjPcb": "ccfef212ec93eba8b3a61908435d2da208ed7e32fe8ccd0853711e7aef4b51b3"
+  },
+  "pcb": {
+    "source_sha256": "8e565e33d9316c4bb3149ddd458f5ed65884f7272a2f37cb7eaa53e99f3769a4",
+    "output_sha256": "3fc766b13154b5f071f76138788103f877d3232c6febad3b4bcc7c8538653204",
+    "streams": 115,
+    "unchanged_streams": 114,
+    "changed_stream": "Tracks6/Data",
+    "independent_reader": "altiumts@0.0.97",
+    "counts": {
+      "components": 17,
+      "nets": 20,
+      "pads": 60,
+      "tracks": 626,
+      "arcs": 26,
+      "vias": 18,
+      "records": 1114
+    },
+    "track_index": 387,
+    "net": "NetLED1_1",
+    "native_byte_offset": 20932,
+    "changed_byte_offsets": [
+      20932,
+      20933,
+      20934
+    ],
+    "width_mils": [
+      15.748,
+      19.685
+    ],
+    "start_mils": {
+      "x": 2608.74,
+      "y": 4554.724
+    },
+    "end_mils": {
+      "x": 2608.74,
+      "y": 4642.678
+    }
+  },
+  "schematic": {
+    "source_sha256": "9664929b84991a4a6d600a319b8ee99d2d5f8b3c7f1c4565b7001534a01f9e68",
+    "output_sha256": "a4f6a0a6c8e16af7ee6107a849e27abfb94fa9e502c2669b768367e7b74fb389",
+    "streams": 3,
+    "unchanged_streams": 2,
+    "changed_stream": "FileHeader",
+    "independent_reader": "altiumts@0.0.97",
+    "counts": {
+      "components": 18,
+      "pins": 64,
+      "wires": 41,
+      "netLabels": 19,
+      "records": 814
+    },
+    "record_index": 55,
+    "frame_count": 815,
+    "component": "R4",
+    "parameter": "Value",
+    "before": "1.5K",
+    "after": "2.21K",
+    "comment_expression": "=Value"
+  }
+}

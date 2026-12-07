@@ -1,0 +1,9 @@
+{
+  "required":["layout","spice"],
+  "analyses":{
+    "spice":{"limits":{"tap":{"min":1.649,"max":1.651}}},
+    "trace_dc":[{"net":"VIN","source_pad":"J1.1","loads_a":{"R1.1":0.000165},"max_drop_v":0.00001}]
+  },
+  "routing":{"nets":{"VIN":{"width_mm":0.5,"neckdown_width_mm":0.28,"neckdown_length_mm":0.8}}},
+  "variants":[{"nets":{"VIN":{"width_mm":0.35,"neckdown_width_mm":0.28,"neckdown_length_mm":0.8}}},{"fillet_radius_mm":0.5}]
+}

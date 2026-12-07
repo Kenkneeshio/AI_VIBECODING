@@ -1,0 +1,21 @@
+{
+  "net": "GND",
+  "source_pad": "K1.1",
+  "sink_pad": "K2.1",
+  "probe_plus": "K3.1",
+  "probe_minus": "K4.1",
+  "dc_current_a": 1.0,
+  "max_dc_mv": 6.0,
+  "mesh_edge_mm": [0.7, 0.35],
+  "mesh_tolerance_mv": 0.02,
+  "bounce": {
+    "inductance_h": 5e-10,
+    "model_source": "Illustrative 0.5 nH signed transfer-inductance sensitivity fixture for K1→K2 injection, observed K3 minus K4. This value is an assigned bench hypothesis.",
+    "valid_through_hz": 30000000,
+    "lines": [
+      {"hz": 1000000, "current_rms_a": 0.1, "limit_mv": 2.0},
+      {"hz": 10000000, "current_rms_a": 0.2, "limit_mv": 8.0},
+      {"hz": 30000000, "current_rms_a": 0.1, "limit_mv": 12.0}
+    ]
+  }
+}

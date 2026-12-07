@@ -1,0 +1,114 @@
+{
+  "mode": "analyze",
+  "required": [
+    "layout",
+    "ground_loop",
+    "ground_noise",
+    "crosstalk"
+  ],
+  "analyses": {
+    "spice": false,
+    "timeout_s": 300,
+    "ground_loop": {
+      "topology_source": "K1 to K2 driving-point copper resistance from the KiPI two-terminal solution on this board. External bonds and 10 mV RMS drive are specified test-fixture values. Board path inductance is omitted in this 60 Hz example.",
+      "nodes": [
+        {
+          "id": "left",
+          "pad": "K1.1",
+          "net": "GND"
+        },
+        {
+          "id": "right",
+          "pad": "K2.1",
+          "net": "GND"
+        },
+        {
+          "id": "chassis",
+          "external": "External chassis contact"
+        }
+      ],
+      "branches": [
+        {
+          "id": "foil",
+          "kind": "board_return",
+          "from": "left",
+          "to": "right",
+          "resistance_ohm": 0.001238299287,
+          "inductance_h": 0.0
+        },
+        {
+          "id": "left_bond",
+          "kind": "bond",
+          "from": "left",
+          "to": "chassis",
+          "resistance_ohm": 0.09,
+          "inductance_h": 5e-07,
+          "drive_v_rms": 0.01
+        },
+        {
+          "id": "right_bond",
+          "kind": "shield",
+          "from": "chassis",
+          "to": "right",
+          "resistance_ohm": 0.09,
+          "inductance_h": 5e-07
+        }
+      ],
+      "frequencies_hz": [
+        60
+      ],
+      "max_circulating_a_rms": 0.1
+    },
+    "ground_noise": {
+      "net": "GND",
+      "source_pad": "K1.1",
+      "sink_pad": "K2.1",
+      "probe_plus": "K3.1",
+      "probe_minus": "K4.1",
+      "dc_current_a": 1.0,
+      "max_dc_mv": 0.75,
+      "mesh_edge_mm": [
+        0.7,
+        0.35
+      ],
+      "mesh_tolerance_mv": 0.02,
+      "bounce": {
+        "inductance_h": 5e-10,
+        "model_source": "Illustrative 0.5 nH signed transfer-inductance sensitivity fixture for K1\u2192K2 injection, observed K3 minus K4. This value is an assigned bench hypothesis.",
+        "valid_through_hz": 30000000,
+        "lines": [
+          {
+            "hz": 1000000,
+            "current_rms_a": 0.1,
+            "limit_mv": 2.0
+          },
+          {
+            "hz": 10000000,
+            "current_rms_a": 0.2,
+            "limit_mv": 8.0
+          },
+          {
+            "hz": 30000000,
+            "current_rms_a": 0.1,
+            "limit_mv": 12.0
+          }
+        ]
+      }
+    },
+    "crosstalk": {
+      "aggressor": "DP",
+      "victim": "DN",
+      "source_pad": "J1.1",
+      "ground_net": "GND",
+      "reference_layer": "B.Cu",
+      "drive_v": 1.0,
+      "rise_time_ps": 100,
+      "source_ohm": 50,
+      "load_ohm": 50,
+      "victim_near_ohm": 50,
+      "victim_far_ohm": 50,
+      "max_next_mv": 50,
+      "max_fext_mv": 30
+    }
+  }
+}

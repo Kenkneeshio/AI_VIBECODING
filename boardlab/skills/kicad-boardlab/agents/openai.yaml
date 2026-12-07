@@ -1,0 +1,4 @@
+interface:
+  display_name: "KiCad BoardLab"
+  short_description: "Optimize KiCad and Altium designs with verified native output"
+  default_prompt: "Use $kicad-boardlab to optimize this design at its current stage, preserve my locks, and report the verified result and remaining constraints."

@@ -1,0 +1,39 @@
+{
+  "required": [
+    "layout"
+  ],
+  "analyses": {
+    "spice": false
+  },
+  "optimizer": {
+    "max_iterations": 3
+  },
+  "routing": {
+    "backend": "native",
+    "only_nets": [
+      "TX"
+    ],
+    "optimize_existing": true,
+    "layers": [
+      "F.Cu"
+    ],
+    "nets": {
+      "TX": {
+        "source_pad": "TP1.1",
+        "offset_mm": 1.4,
+        "entry_angle_deg": 30,
+        "fillet_radius_mm": 1.15,
+        "width_mm": 0.48,
+        "neckdown_width_mm": 0.18,
+        "neckdown_length_mm": 0.6,
+        "taper_length_mm": 3.0,
+        "taper_steps": 4,
+        "min_length_mm": 24.65,
+        "max_length_mm": 24.85
+      }
+    }
+  },
+  "variants": [
+    {}
+  ]
+}

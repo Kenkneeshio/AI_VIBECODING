@@ -1,0 +1,23 @@
+/runs/
+__pycache__/
+*.py[cod]
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.lck
+*-backups/
+node_modules/
+.venv/
+/tool-data/downloads/
+/tool-data/runtime/
+/tool-data/electrical-runtime/
+/tool-data/vendor/
+/tool-data/boardlab.cany/
+/tool-data/inspections/
+/tool-data/extra/*/
+/tool-data/evidence/
+/tool-data/catalog.json
+/tool-data/LOCAL-INDEX.md
+/tool-data/ic-guest-evidence.tar.gz
+# Solver replay reads the two field-monitor logs alongside the reference HDF5 data.
+!examples/emc/verification/*/openems.log

@@ -1,0 +1,15 @@
+* text=auto eol=lf
+
+# Reference boards, solver samples and pinned third-party files retain their exact bytes.
+*.kicad_* -text
+*.cir -text
+examples/**/verification/** -text
+examples/altium/ch340g/** -text
+examples/altium/ne555/** -text
+examples/altium/chibi-chip/** -text
+examples/altium/verified-ch340g/** -text
+*.PcbDoc binary
+*.SchDoc binary
+*.whl binary
+*.zip binary
+*.h5 binary

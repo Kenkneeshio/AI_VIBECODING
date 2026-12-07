@@ -1,0 +1,36 @@
+{
+  "name": "divider",
+  "title": "Two-resistor voltage divider",
+  "board_mm": [22, 18],
+  "track_width_mm": 0.25,
+  "clearance_mm": 0.2,
+  "components": [
+    {
+      "ref": "J1",
+      "symbol": "Connector_Generic:Conn_01x03",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "value": "VIN_TAP_GND",
+      "pcb_mm": [5, 5],
+      "exclude_from_sim": true,
+      "pins": {"1": "VIN", "2": "TAP", "3": "GND"}
+    },
+    {
+      "ref": "R1",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "value": "10k",
+      "pcb_mm": [13, 5],
+      "pins": {"1": "VIN", "2": "TAP"}
+    },
+    {
+      "ref": "R2",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "value": "10k",
+      "pcb_mm": [13, 10.08],
+      "rotation": 180,
+      "pins": {"1": "TAP", "2": "GND"}
+    }
+  ],
+  "spice_directives": ["Vstim VIN GND DC 3.3", ".op", ".print op v(TAP)"]
+}

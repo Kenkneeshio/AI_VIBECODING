@@ -1,0 +1,132 @@
+{
+  "required": [
+    "layout",
+    "impedance",
+    "emi",
+    "immunity",
+    "thermal"
+  ],
+  "variants": [
+    {}
+  ],
+  "analyses": {
+    "timeout_s": 300,
+    "spice": false,
+    "impedance": {
+      "reference_layer": "B.Cu",
+      "ground_net": "GND",
+      "lines": [
+        {
+          "net": "TX",
+          "target_ohm": 50,
+          "tolerance_ohm": 3,
+          "widths_mm": [
+            0.28,
+            0.34,
+            0.38,
+            0.42
+          ]
+        },
+        {
+          "pair": [
+            "DP",
+            "DN"
+          ],
+          "target_ohm": 100,
+          "tolerance_ohm": 5,
+          "widths_mm": [
+            0.26,
+            0.30,
+            0.34
+          ],
+          "gaps_mm": [
+            0.16,
+            0.22,
+            0.28
+          ]
+        }
+      ]
+    },
+    "emi": {
+      "path": {
+        "net": "RAIL",
+        "from_pad": "TP3.1",
+        "to_pad": "TP4.1",
+        "reference_net": "GND",
+        "reference_layer": "B.Cu",
+        "height_mm": 0.2,
+        "epsilon_r": 4.2,
+        "copper_um": 35
+      },
+      "excitation_source": "Synthetic isolated RMS sinusoidal currents and illustrative engineering masks for the characterization coupon.",
+      "conducted": {
+        "receiver_ohm": 50,
+        "lisn_l_h": 5e-05,
+        "lisn_series_ohm": 5,
+        "coupling_f": 1e-07,
+        "dut_shunt_ohm": 1000,
+        "rbw_hz": 9000,
+        "lines": [
+          {
+            "hz": 150000,
+            "current_rms_a": 1e-06,
+            "limit_dbuv": 55
+          },
+          {
+            "hz": 1000000,
+            "current_rms_a": 2e-06,
+            "limit_dbuv": 55
+          },
+          {
+            "hz": 10000000,
+            "current_rms_a": 1e-06,
+            "limit_dbuv": 55
+          }
+        ]
+      },
+      "radiated": {
+        "distance_m": 3,
+        "angle_step_deg": 10,
+        "rbw_hz": 120000,
+        "lines": [
+          {
+            "hz": 30000000,
+            "current_rms_a": 0.001
+          },
+          {
+            "hz": 100000000,
+            "current_rms_a": 0.001
+          },
+          {
+            "hz": 200000000,
+            "current_rms_a": 0.001
+          }
+        ],
+        "mask": "fcc_15_109a_3m"
+      }
+    },
+    "immunity": {
+      "source_pad": "TP7.1",
+      "return_pad": "TP6.1",
+      "monitor_pad": "C1.1",
+      "open_circuit_vrms": 1,
+      "source_ohm": 150,
+      "coupling_f": 1e-06,
+      "max_monitor_vrms": 0.75,
+      "start_hz": 150000,
+      "stop_hz": 80000000,
+      "points": 401
+    },
+    "thermal": {
+      "net": "RAIL",
+      "source_pad": "TP3.1",
+      "load_pad": "TP4.1",
+      "current_a": 1,
+      "max_rise_c": 20,
+      "ambient_c": 25,
+      "airflow_m_s": 0,
+      "grid_mm": 0.25,
+      "capacity_ceiling_a": 10
+    }
+  }
+}

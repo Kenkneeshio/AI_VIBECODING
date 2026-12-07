@@ -1,0 +1,28 @@
+{
+  "stage": "schematic",
+  "optimizer": {
+    "max_iterations": 8
+  },
+  "schematic": {
+    "locked": [
+      "R1"
+    ],
+    "values": {
+      "R2": [
+        "4.7k",
+        "1k",
+        "5k"
+      ]
+    }
+  },
+  "analyses": {
+    "spice": {
+      "limits": {
+        "tap": {
+          "min": 1.095,
+          "max": 1.105
+        }
+      }
+    }
+  }
+}

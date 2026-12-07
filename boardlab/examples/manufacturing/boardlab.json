@@ -1,0 +1,21 @@
+{
+  "required": ["layout","dfm","dft"],
+  "analyses": {
+    "spice": false,
+    "dfm": {
+      "profile_source": "Illustrative two-layer fabrication and assembly screening limits for this coupon; not a supplier quote.",
+      "min_track_mm":0.15, "min_space_mm":0.15, "min_drill_mm":0.25, "min_annulus_mm":0.12,
+      "tombstone":{"refs":["R1"],"lookahead_mm":1.0,"sampling_mm":0.05,"max_imbalance":0.25,
+                   "repair_refs":["R1"],"max_repair_length_mm":7.0}
+    },
+    "dft": {
+      "fixture_source":"Illustrative front-side bed-of-nails fixture requiring 1.2 mm exposed copper and 2.54 mm simultaneous pitch.",
+      "required_nets":["AGND","DGND"],"side":"F.Cu","min_land_mm":1.2,"min_pitch_mm":2.54,
+      "probe_body_clearance_mm":0.25,
+      "repairs":[
+        {"net":"AGND","reference":"TP901","x_mm":104,"y_mm":89,"land_mm":1.5},
+        {"net":"DGND","reference":"TP902","x_mm":118,"y_mm":89,"land_mm":1.5}
+      ]
+    }
+  }
+}

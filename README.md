@@ -9,6 +9,7 @@ Maintained by [Kenkneeshio](https://github.com/Kenkneeshio).
 | Section | Purpose | Status |
 | --- | --- | --- |
 | [Home Assistant](home-assistant/README.md) | Custom integrations, apps/add-ons, dashboard cards, automations, scripts, and assets | [Roomcraft](home-assistant/projects/roomcraft/README.md) — active second-floor layout editor; [Tuya LAN](home-assistant/projects/tuya-lan/README.md) — local-control pilot; [ishioho](home-assistant/projects/ishioho/README.md) — legacy prototype |
+| [BoardLab](boardlab/README.md) | KiCad and Altium PCB routing, simulation, and verification | [Tested example and native Altium write-back](boardlab/examples/altium/BoardLab.md) |
 
 Additional project areas can be added as new ideas take shape.
 
@@ -28,6 +29,7 @@ Use [the contribution guide](CONTRIBUTING.md) for repository conventions and the
 AI_VIBECODING/
 ├── README.md
 ├── CONTRIBUTING.md
+├── boardlab/
 └── home-assistant/
     ├── README.md
     ├── projects/

@@ -1,0 +1,22 @@
+BoardLab signed four-terminal noise transfer
+Iharm 0 src AC 1
+Vsense src 0 0
+Hr0 rnode0 0 Vsense 0.00050927403837208707
+Fi0 rnode0 probe0 Vsense 1
+Lx0 probe0 rnode0 5.0000000000000003e-10
+Hr1 rnode1 0 Vsense 0.00050931814597745021
+Fi1 rnode1 probe1 Vsense 1
+Lx1 probe1 rnode1 5.0000000000000003e-10
+.control
+set noaskquit
+set wr_singlescale
+set numdgt=15
+ac lin 1 1000000 1000000
+wrdata tone-0.dat real(v(probe0)) imag(v(probe0)) real(v(probe1)) imag(v(probe1))
+ac lin 1 10000000 10000000
+wrdata tone-1.dat real(v(probe0)) imag(v(probe0)) real(v(probe1)) imag(v(probe1))
+ac lin 1 30000000 30000000
+wrdata tone-2.dat real(v(probe0)) imag(v(probe0)) real(v(probe1)) imag(v(probe1))
+quit
+.endc
+.end

@@ -1,0 +1,42 @@
+[
+  {
+    "variant": "default",
+    "via_counts": {
+      "all": 7,
+      "signal_transition": 0,
+      "thermal": 4,
+      "stitch": 3,
+      "unclassified": 0
+    },
+    "board_sha256": "8ab5c46d6d80a7c97a0224a810091b94d83f8770c4e59e8ad615643eb13b41cf",
+    "values": [
+      0.053248538735110165,
+      0.05282247466903748
+    ],
+    "driving_point_ohm": 0.00026648795590403836,
+    "kcl_relative_error": [
+      1.2390088954816747e-13,
+      8.837375276016246e-14
+    ]
+  },
+  {
+    "variant": "dense",
+    "via_counts": {
+      "all": 14,
+      "signal_transition": 0,
+      "thermal": 9,
+      "stitch": 5,
+      "unclassified": 0
+    },
+    "board_sha256": "623b1697dfdc864e073efa5ebe4598eec75367e6175b8fa1f07ff77811f91bf4",
+    "values": [
+      0.004890919437693802,
+      0.0050466097072923094
+    ],
+    "driving_point_ohm": 0.00022323200613110785,
+    "kcl_relative_error": [
+      4.511946372076636e-13,
+      5.024869409453459e-13
+    ]
+  }
+]
